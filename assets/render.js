@@ -34,10 +34,24 @@ function inlineMd(text) {
   return out + esc(s.slice(last));
 }
 
+function splitTableRow(line) {
+  return String(line).trim().replace(/^\|/, '').replace(/\|$/, '')
+    .split('|').map(function (c) { return c.trim(); });
+}
+
+function isTableDivider(line) {
+  if (!/^\s*\|/.test(line)) return false;
+  var cells = splitTableRow(line);
+  return cells.length > 0 && cells.every(function (c) {
+    return /^:?-{2,}:?$/.test(c.replace(/\s/g, ''));
+  });
+}
+
 function isBlockStart(line) {
   return /^\s*```/.test(line) || /^#{1,6}\s/.test(line) || /^\s*>\s?/.test(line)
     || /^\s*\d+\.\s/.test(line) || /^\s*[-*+]\s/.test(line)
-    || /^\s*(---|\*\*\*)\s*$/.test(line) || /^\s*[—–]\s/.test(line);
+    || /^\s*(---|\*\*\*)\s*$/.test(line) || /^\s*[—–]\s/.test(line)
+    || /^\s*\|/.test(line);
 }
 
 function markdownBlocks(body) {
@@ -59,9 +73,27 @@ function markdownBlocks(body) {
 
     if (/^\s*(---|\*\*\*)\s*$/.test(line)) { html.push('<hr>'); i += 1; continue; }
 
+    if (/^\s*\|/.test(line) && i + 1 < lines.length && isTableDivider(lines[i + 1])) {
+      var head = splitTableRow(line);
+      i += 2;
+      var bodyRows = [];
+      while (i < lines.length && /^\s*\|/.test(lines[i]) && !isTableDivider(lines[i])) {
+        bodyRows.push(splitTableRow(lines[i]));
+        i += 1;
+      }
+      var thead = '<thead><tr>' + head.map(function (c) {
+        return '<th>' + inlineMd(c) + '</th>';
+      }).join('') + '</tr></thead>';
+      var tbody = '<tbody>' + bodyRows.map(function (row) {
+        return '<tr>' + row.map(function (c) { return '<td>' + inlineMd(c) + '</td>'; }).join('') + '</tr>';
+      }).join('') + '</tbody>';
+      html.push('<div class="table-wrap"><table>' + thead + tbody + '</table></div>');
+      continue;
+    }
+
     var heading = line.match(/^(#{1,6})\s+(.*)$/);
     if (heading) {
-      var level = Math.min(heading[1].length + 1, 6);
+      var level = Math.min(heading[1].length, 6);
       html.push('<h' + level + '>' + inlineMd(heading[2]) + '</h' + level + '>');
       i += 1;
       continue;
