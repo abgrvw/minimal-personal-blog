@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title><![CDATA[AERO INTELLIGENCE]]></title>
+    <link>https://abgrvw.vercel.app/</link>
+    <description><![CDATA[AERO INTELLIGENCE 的日记]]></description>
+    <language>zh-CN</language>
+    <atom:link href="https://abgrvw.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[从上海到悉尼：飞机如何穿越西太平洋？]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-7</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-7</guid>
+      <pubDate>Sat, 05 Dec 2026 12:15:07 GMT</pubDate>
+      <description><![CDATA[从上海到悉尼：飞机如何穿越西太平洋？ 上海浦东（ZSPD）与悉尼国际机场（YSSY）之间的大圆距离约为 7,860 公里 ，飞行时间通常在 10 小时左右 。 从地图上看，这是一条由北半球飞向南半球、跨越赤道的国际航线。但在实际运行中，飞机并不会简单地沿着两座机场之间的最短路径飞行。 中国的国际进出境航路、日本的洋区飞行规则、西太平洋的空域结构，以及澳大利亚的灵活航路运行机制，共同决定了这条航线的]]></description>
+      <content:encoded><![CDATA[<h1>从上海到悉尼：飞机如何穿越西太平洋？</h1>
+<p class="lede">上海浦东（ZSPD）与悉尼国际机场（YSSY）之间的大圆距离约为 <strong>7,860 公里</strong>，飞行时间通常在 <strong>10 小时左右</strong>。</p>
+<p>从地图上看，这是一条由北半球飞向南半球、跨越赤道的国际航线。但在实际运行中，飞机并不会简单地沿着两座机场之间的最短路径飞行。</p>
+<p>中国的国际进出境航路、日本的洋区飞行规则、西太平洋的空域结构，以及澳大利亚的灵活航路运行机制，共同决定了这条航线的实际飞行路径。</p>
+<p><strong>2026 年 5 月 14 日，日本正式实施扩展后的东亚与大洋洲之间的用户优选航路（UPR）运行机制</strong>，也为上海飞往澳大利亚的航班提供了更加灵活的航路选择。</p>
+<hr>
+<h2>01｜上海飞往悉尼，有哪些航路选择？</h2>
+<p>从航路网络及公开飞行计划来看，上海与悉尼之间的航线可以划分为<strong>东部走廊</strong>和<strong>西部走廊</strong>两类航空走廊。</p>
+<h3>东部走廊：经日本进入西太平洋</h3>
+<p>目前，上海飞往澳大利亚的航班在选择东部走廊时，均经 <strong>LAMEN</strong> 出境，进入日本福冈飞行情报区（Fukuoka FIR）。</p>
+<p>LAMEN 位于上海以东的东海海域，坐标为 31°36′N、124°00′E，是上海 FIR 与福冈 FIR 之间的重要航路衔接点。</p>
+<p>航班通过 LAMEN 后，经 A593 及日本境内相关 ATS 航路向东、向南飞行，随后进入西太平洋洋区空域，经关岛、巴布亚新几内亚附近区域，最终进入澳大利亚管辖空域。</p>
+<p><strong>代表性 ATS 航路：</strong></p>
+<blockquote>A593、G339、A339、A216、B462、R204 等。</blockquote>
+<p>随着 UPR 运行机制的发展，航班在符合规定的洋区空域内，也可以采用经纬度航路点及 DCT 直飞航段进行航路优化。</p>
+<p><img src="https://abgrvw.vercel.app/images/浦东悉尼.jpg" alt="图片说明"></p>
+<h3>西部走廊：经菲律宾方向南下</h3>
+<p>西部走廊则沿中国东南方向的航路网络飞行，经 <strong>DOTMI</strong> 衔接香港 FIR，随后经菲律宾及印度尼西亚附近空域，进入澳大利亚北部，再继续飞往悉尼。</p>
+<p><strong>代表性 ATS 航路：</strong></p>
+<blockquote>A470、A461、B473、B587 等。</blockquote>
+<p>与东部走廊相比，西部走廊整体位置更加偏西，经过的空域及航路网络也有所不同。</p>
+<p><img src="https://abgrvw.vercel.app/images/浦东墨尔本.jpg" alt="图片说明"></p>
+<p>两类走廊并非两条固定不变的航路，而是由国际进出境航路、ATS 航路、直飞航段及不同 FIR 的运行规则共同组成的航空运输网络。</p>
+<p>航空公司需要综合高空风场、气象条件、空域限制及航路可用性，确定具体的飞行路径。</p>
+<hr>
+<h2>02｜从 LAMEN 出境后，飞机如何向南飞行？</h2>
+<p>对于选择东部走廊的上海—悉尼航班而言，LAMEN 是连接中国境内航路网络与日本航路网络的重要节点。</p>
+<p>但通过 LAMEN 进入福冈 FIR，并不意味着飞机可以立即沿最短路径飞往澳大利亚。</p>
+<p>整个东部走廊可以划分为四个运行阶段。</p>
+<h3>第一阶段：中国境内航段</h3>
+<p>飞机从上海浦东机场起飞，通过标准仪表离场程序（SID）及相关 ATS 航路飞往 <strong>LAMEN</strong>，完成与福冈 FIR 的航路衔接。</p>
+<h3>第二阶段：福冈 FIR 航段</h3>
+<p>飞机经 LAMEN 进入福冈 FIR 后，沿 A593 及后续 ATS 航路飞行，逐步转向南方，并根据日本 AIP 公布的航路使用规定衔接西太平洋洋区空域。</p>
+<p><strong>G339 和 A339</strong> 是这一方向具有代表性的南北向航路。</p>
+<h3>第三阶段：西太平洋洋区航段</h3>
+<p>飞机继续向南飞行，根据沿途空域的运行要求，使用固定 ATS 航路或 UPR，在满足空域限制及管制要求的前提下优化跨洋飞行路径。</p>
+<h3>第四阶段：澳大利亚航段</h3>
+<p>进入澳大利亚管辖空域后，飞机按照澳大利亚公布的航路及灵活飞行计划规则继续飞行，最终衔接悉尼机场的标准仪表进场程序（STAR）。</p>
+<p>因此，一条完整的上海—悉尼东部走廊航路，实际上是多种航路运行方式的组合：</p>
+<blockquote><strong>中国国际进出境航路 → 日本 ATS 航路 → 西太平洋洋区 UPR 或固定航路 → 澳大利亚境内航路</strong></blockquote>
+<hr>
+<h2>03｜为什么上海飞悉尼需要关注日本 AIP？</h2>
+<p>虽然上海—悉尼航班并不在日本境内起降，但只要选择东部走廊，就需要关注日本公布的航路及飞行计划规则。</p>
+<p>福冈飞行情报区（RJJJ）不仅覆盖日本列岛附近空域，还延伸至广阔的西太平洋洋区。</p>
+<p>在日本 AIP 中，与这类航班密切相关的一个章节是：</p>
+<blockquote><strong>ENR 3.5 — OTHER ROUTES</strong><br><br>其他航路</blockquote>
+<p>日本 AIP ENR 3.5 除了公布部分特殊航路外，还包含大量有关航路使用、洋区运行及飞行计划的补充规定。</p>
+<p>其主要内容涉及：</p>
+<ul><li><strong>Direct Routes</strong>：直飞航路；</li><li><strong>Oceanic Transition Routes</strong>：洋区过渡航路；</li><li><strong>Additional Articles for ATS Route</strong>：ATS 航路补充规定。</li></ul>
+<p>其中，洋区过渡航路主要用于衔接相关航路网络与洋区空域，而 ATS 航路补充规定则进一步明确不同运行场景下的航路规划要求。</p>
+<p>对于上海飞往悉尼的航班，尤其值得关注的是 ENR 3.5 中的第 3.15 项：</p>
+<blockquote><strong>Operation for use of User Preferred Route</strong><br><br>用户优选航路（UPR）运行规定</blockquote>
+<p>该部分针对不同国际航空走廊规定了相应的 UPR 适用范围、航路衔接要求、空域边界以及运行限制。</p>
+<p>2026 年 5 月实施的日本、东亚与大洋洲之间的 UPR 运行机制，则被纳入其中的 <strong>第 3.15.5 项</strong>。这也是日本 AIP 区别于单纯航路图的重要地方。</p>
+<p><strong>航路图能够告诉航空公司有哪些航路和航路点，而 ENR 3.5 则进一步说明这些航路如何使用、在哪些条件下可以进行直飞，以及哪些空域允许灵活规划航路。</strong></p>
+<hr>
+<h2>04｜什么是 UPR？</h2>
+<p><strong>UPR（User Preferred Route）</strong>，通常译为用户优选航路。</p>
+<p>传统 ATS 航路由预先公布的航路点及航段组成，航空公司主要沿既有航路网络规划飞行路径。</p>
+<p>这种运行模式有利于组织交通流及实施空中交通管理，但固定航路并不一定能够适应每天变化的高空风场和气象条件。</p>
+<p>特别是在长距离跨洋飞行中，高空风场对飞行时间及燃油消耗的影响十分明显。</p>
+<p>UPR 允许航空公司在规定的空域范围及运行条件下，根据飞机性能、风场、气象和其他运行限制，为具体航班设计更加经济的飞行路径。</p>
+<p>在飞行计划中，UPR 可以由已公布的航路点、经纬度坐标点及 DCT 直飞航段组成。</p>
+<h3>固定 ATS 航路与 UPR 对比</h3>
+<div class="table-wrap"><table><thead><tr><th>对比项目</th><th>固定 ATS 航路</th><th>UPR</th></tr></thead><tbody><tr><td>航路结构</td><td>预先公布</td><td>根据具体航班规划</td></tr><tr><td>航路点</td><td>以公布航路点为主</td><td>可使用符合规定的经纬度坐标点</td></tr><tr><td>航路灵活性</td><td>相对有限</td><td>相对较高</td></tr><tr><td>气象适应能力</td><td>受既有航路网络限制</td><td>可结合气象条件优化</td></tr><tr><td>空域限制</td><td>必须遵守</td><td>必须遵守</td></tr><tr><td>ATC 许可</td><td>需要</td><td>需要</td></tr></tbody></table></div>
+<p>需要注意的是，<strong>UPR 并不意味着飞机可以在洋区任意飞行</strong>。航空公司仍然需要满足相关导航性能、空域限制、航路衔接、管制移交及飞行计划要求。</p>
+<blockquote><strong>UPR 的核心不是取消航路规则，而是在既定规则之内扩大航空公司的航路优化空间。</strong></blockquote>
+<hr>
+<h2>05｜日本与东亚至澳大利亚航路的 UPR 改革</h2>
+<p>根据日本民航局（JCAB）在 2026 年第 50 次非正式太平洋空中交通管制协调小组会议（IPACG/50）上公布的资料，在 UPR 试运行启动之前，中国、韩国、日本与大洋洲之间的相关航班中，<strong>超过 90% 在福冈 FIR 内使用 G339 和 A339 航路。</strong></p>
+<p>这两条航路承担了大量东亚与大洋洲之间的南北向航空交通，但相对集中的航路结构，也限制了航空公司进一步优化飞行路径的空间。为改善这一情况，日本开始扩大 UPR 运行范围。</p>
+<h3>UPR 运行发展时间线</h3>
+<p><strong>2024 年 11 月 28 日｜启动试运行</strong></p>
+<p>福冈区域管制中心（Fukuoka ACC）启动东亚与大洋洲之间的 UPR 试运行，并通过 AIP SUP 公布相关运行规定。</p>
+<p><strong>2024 年 11 月至 2026 年 4 月｜运行验证</strong></p>
+<p>开展为期约 18 个月的试运行，持续评估 UPR 对飞行效率、空中交通管理及现有航路运行的影响。</p>
+<p><strong>2026 年 5 月 14 日｜正式实施</strong></p>
+<p>扩大原有日本—大洋洲 UPR 运行范围，并正式建立东亚—大洋洲 UPR 运行机制，相关规则纳入日本 AIP。</p>
+<h3>适用的澳大利亚机场</h3>
+<div class="table-wrap"><table><thead><tr><th>ICAO 代码</th><th>机场</th></tr></thead><tbody><tr><td>YSSY</td><td>悉尼</td></tr><tr><td>YBBN</td><td>布里斯班</td></tr><tr><td>YBCS</td><td>凯恩斯</td></tr><tr><td>YBCG</td><td>黄金海岸</td></tr><tr><td>YMML</td><td>墨尔本</td></tr><tr><td>YPPH</td><td>珀斯</td></tr></tbody></table></div>
+<p>对于上海飞往悉尼、墨尔本、布里斯班等机场的航班而言，这意味着符合条件的航班可以在相关洋区空域内利用 UPR 机制进行航路优化。</p>
+<hr>
+<h2>06｜日本 AIP ENR 3.5 对 UPR 有哪些限制？</h2>
+<p>根据日本民航局公布的正式运行方案，UPR 并不是在整个福冈 FIR 内无条件开放，而是具有明确的<strong>航路衔接点、地理边界及高度限制</strong>。</p>
+<h3>福冈 FIR：指定航路衔接点</h3>
+<p>相关 UPR 需要通过以下指定航路点与既有 ATS 航路进行衔接：</p>
+<blockquote><strong>BIXAK、TAXON、UKATA、NOGAK、UPDOB、KAKNI</strong></blockquote>
+<p>在这些航路点及其北侧，航空公司仍需要按照规定使用既有 ATS 航路。</p>
+<p>对于经 LAMEN 进入福冈 FIR 的上海—悉尼航班而言，这意味着飞机并不能从 LAMEN 直接开始任意规划 UPR，而是需要先按照既有航路结构飞行，并满足 UPR 的衔接要求。</p>
+<h3>福冈 FIR：UPR 区域西侧边界</h3>
+<p>相关 UPR 必须规划在以下航路边界上或其东侧：</p>
+<blockquote><strong>BIXAK — G339 — SABGU — A339 — KEITH</strong></blockquote>
+<p>这条由航路点及 ATS 航路组成的边界，限定了相关 UPR 在福冈 FIR 内的西侧规划范围。</p>
+<p>G339 和 A339 因此具有双重作用：</p>
+<ul><li>作为传统 ATS 航路，承担南北向航空交通；</li><li>作为 UPR 规划范围的边界组成部分，限定灵活航路的适用区域。</li></ul>
+<p>这一规定使航空公司可以在边界以东的洋区空域进行灵活选路，同时避免对现有西侧航路网络及交通流造成不必要的影响。</p>
+<h3>关岛 CTA：高度分层运行</h3>
+<p>关岛管制区（Guam CTA）则根据飞行高度层设置不同的航路规划要求。</p>
+<div class="table-wrap"><table><thead><tr><th>飞行高度层</th><th>航路规划要求</th></tr></thead><tbody><tr><td><strong>FL310 及以上</strong></td><td>允许规划 UPR</td></tr><tr><td><strong>FL300 及以下</strong></td><td>应使用现有 ATS 航路</td></tr></tbody></table></div>
+<p>这种运行方式在为高空巡航航班提供灵活航路选择的同时，保留了较低高度层的固定航路运行结构。</p>
+<blockquote><strong>UPR 的适用性不仅取决于飞机所在的地理位置，还取决于飞行高度及所在管制空域的具体运行规则。</strong></blockquote>
+<hr>
+<h2>07｜穿越西太平洋，飞机由谁管制？</h2>
+<p>从上海经东部走廊飞往悉尼，航班需要在多个国家和地区负责提供航空交通服务的空域之间进行移交。</p>
+<p>相关飞行情报区及管制空域主要包括：</p>
+<div class="table-wrap"><table><thead><tr><th>空域</th><th>ICAO 代码</th><th>所在区域</th></tr></thead><tbody><tr><td>上海 FIR</td><td>ZSHA</td><td>中国东部</td></tr><tr><td>福冈 FIR</td><td>RJJJ</td><td>日本及西太平洋</td></tr><tr><td>Oakland Oceanic FIR</td><td>KZAK</td><td>太平洋洋区</td></tr><tr><td>Guam CTA</td><td>—</td><td>关岛附近空域</td></tr><tr><td>莫尔兹比港 FIR</td><td>AYPM</td><td>巴布亚新几内亚</td></tr><tr><td>霍尼亚拉 FIR</td><td>AGGG</td><td>所罗门群岛附近</td></tr><tr><td>布里斯班 FIR</td><td>YBBB</td><td>澳大利亚东部及相关洋区</td></tr></tbody></table></div>
+<p>具体航班经过哪些 FIR 及管制空域，取决于实际飞行路径，并非所有航班都需要经过上述全部空域。</p>
+<p>值得注意的是：</p>
+<blockquote><strong>飞行情报区（FIR）边界与国家领空边界并不是同一个概念。</strong></blockquote>
+<p>在西太平洋，部分国家和地区负责提供航空交通服务的空域，远远超出其陆地及领海范围。</p>
+<p>因此，飞机即使没有飞越某个国家的陆地，也可能进入由该国负责提供航空交通服务的空域。</p>
+<p>对于跨洋航班而言，航空公司不仅需要关注各 FIR 之间的航路衔接，还需要关注不同空域的通信、导航、监视及飞行计划要求。</p>
+<h3>进入澳大利亚空域之后</h3>
+<p>澳大利亚同样采用灵活航路规划机制。</p>
+<p>Airservices Australia 通过以下文件公布偏离固定航路网络的飞行计划要求：</p>
+<blockquote><strong>Off Air Routes Planning Manual（OARP Manual）</strong><br><br>非固定航路飞行计划手册</blockquote>
+<p>其中包括 UPR 运行规则、UPR 排除区域及特定空域的航路规划限制。</p>
+<p>因此，经西太平洋飞往悉尼的航班，在进入澳大利亚管辖空域后，还需要进一步满足澳大利亚自身的 UPR 及 ATS 航路使用规定。</p>
+<hr>
+<h2>08｜UPR 的运行效果如何？</h2>
+<p>根据日本民航局公布的数据，在约 18 个月的试运行期间，共有 <strong>2,727 架次航班</strong>使用相关 UPR 机制。</p>
+<div class="table-wrap"><table><thead><tr><th>运行类别</th><th>航班数量</th></tr></thead><tbody><tr><td>东亚—大洋洲 UPR</td><td>1,501 架次</td></tr><tr><td>日本—大洋洲放宽限制后的 UPR</td><td>1,226 架次</td></tr><tr><td><strong>合计</strong></td><td><strong>2,727 架次</strong></td></tr></tbody></table></div>
+<p>试运行期间，<strong>没有报告因 ATC 间隔要求而必须重新规划航路的案例。</strong></p>
+<p>日本民航局据此认为，在规定的空域范围及运行条件下提供 UPR，不会对现有 ATS 航路运行造成不利影响。</p>
+<p><em>注：上述数据属于整个 UPR 试运行项目的统计，并非上海—悉尼航线的专项运行数据。</em></p>
+<p>UPR 的价值不仅体现在缩短飞行距离，还在于为航空公司提供更多航路选择，使航班能够更好地适应高空风场、气象条件及动态空域限制。</p>
+<p>对于长距离跨洋航线而言，这种灵活性具有重要的运行价值。</p>
+<hr>
+<h2>09｜为什么每天的飞行航迹都不一样？</h2>
+<p>即使是同一家航空公司、同一个航班号、同一种机型，每天的实际飞行航迹也可能有所不同。除了航路使用规定之外，以下因素同样会影响上海至悉尼的航路规划。</p>
+<h3>高空风场</h3>
+<p>航空公司需要综合评估不同航路及飞行高度层的风向和风速。适当增加飞行距离以利用顺风或避开逆风，有时反而能够减少飞行时间及燃油消耗。</p>
+<p><strong>最短距离航路并不一定是最经济的航路。</strong></p>
+<h3>热带辐合带（ITCZ）</h3>
+<p>上海至悉尼航线需要跨越赤道附近的热带辐合带（Intertropical Convergence Zone）。</p>
+<p>该区域容易出现大范围强对流天气，航空公司需要结合卫星云图、高空气象预报及 SIGMET 调整飞行路径，避开危险天气。</p>
+<h3>台风与热带气旋</h3>
+<p>西太平洋的台风，以及澳大利亚附近海域的热带气旋，可能影响航路可用性，并导致航班出现较大范围的绕飞。</p>
+<h3>火山灰</h3>
+<p>印度尼西亚及巴布亚新几内亚附近存在较多活跃火山。</p>
+<p>火山喷发形成的火山灰云可能影响相关空域，航空公司需要根据火山灰咨询信息（VAA）、火山灰 SIGMET 及相关 NOTAM 调整飞行计划。</p>
+<h3>动态空域限制</h3>
+<p>军事演习、火箭发射、临时危险区、航路关闭及其他空域限制，也可能改变航班的实际飞行路径。</p>
+<p>即使相关区域允许 UPR，航空公司仍然必须遵守有效的空域限制。</p>
+<h3>EDTO 运行要求</h3>
+<p>对于涉及延程运行（Extended Diversion Time Operations）的航班，航路备降机场的可用性、气象条件及航空器的运行批准，同样可能限制跨洋航路的选择。</p>
+<p>UPR 的推广并不能消除这些运行限制，但能够使航空公司在满足限制的前提下，获得更大的航路优化空间。</p>
+<hr>
+<h2>结语</h2>
+<p>从上海到悉尼，一条近 8,000 公里的国际航线，背后是由多个国家和地区共同维护的航空交通网络。</p>
+<p>从 LAMEN 出境，到福冈 FIR 内的 ATS 航路，再到西太平洋 UPR 区域及澳大利亚的航路网络，每一个飞行阶段都受到不同航行情报资料及运行规则的约束。</p>
+<p>2026 年，日本正式扩大东亚与大洋洲之间的 UPR 运行范围，也反映出国际民航航路运行模式正在发生变化：</p>
+<blockquote><strong>从以固定 ATS 航路为主，逐步转向固定航路与灵活航路相结合的运行模式。</strong></blockquote>
+<p>对于航行情报而言，仅仅掌握航路及航路点的地理位置已经不够，还需要关注航路适用条件、国际进出境规则、UPR 区域边界、飞行高度限制以及动态空域信息。</p>
+<p>未来，一条国际航线如何飞行，将越来越依赖航行情报、航空气象、空域管理与飞行计划系统之间的协同。</p>
+<hr>
+<h2>参考资料</h2>
+<ul><li>AIP Japan — ENR 3.5 OTHER ROUTES</li><li>JCAB — IPACG/50 IP/05，2026 年 7 月</li><li>中国大陆地区国际航班进出境航路资料</li><li>Airservices Australia — Off Air Routes Planning Manual</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[一个新的飞行情报区是如何诞生的？——多哈FIR全面实施纪实]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-6</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-6</guid>
+      <pubDate>Mon, 30 Nov 2026 03:40:29 GMT</pubDate>
+      <description><![CDATA[2026年11月26日，卡塔尔民航局（QCAA）发布公告，宣布卡塔尔正式承担多哈飞行情报区（Doha FIR）内相关国际水域上空的空中交通管理职责。 至此， 多哈FIR完成了自2022年启用以来的全部实施阶段。 对于普通旅客而言，这或许只是平常的一天。但在航行情报和航空运行领域，多个管制扇区、通信频率、ATS航路、航路点及航图在同一个AIRAC生效日迎来了调整。 曾经横亘在多哈FIR与巴林FIR之]]></description>
+      <content:encoded><![CDATA[<p class="lede">2026年11月26日，卡塔尔民航局（QCAA）发布公告，宣布卡塔尔正式承担多哈飞行情报区（Doha FIR）内相关国际水域上空的空中交通管理职责。</p>
+<p>至此，<strong>多哈FIR完成了自2022年启用以来的全部实施阶段。</strong></p>
+<p><img src="https://abgrvw.vercel.app/images/OTDF.jpg" alt="图片说明"></p>
+<p>对于普通旅客而言，这或许只是平常的一天。但在航行情报和航空运行领域，多个管制扇区、通信频率、ATS航路、航路点及航图在同一个AIRAC生效日迎来了调整。</p>
+<p>曾经横亘在多哈FIR与巴林FIR之间的FL245垂直分界，也随之退出历史舞台。</p>
+<p><strong>从最初的申请到最终实施，一个新的飞行情报区究竟是如何诞生的？</strong></p>
+<hr>
+<h2>01 / 一个航空枢纽，为何曾经没有自己的FIR？</h2>
+<p>如果翻阅2022年以前的中东高空航路图，会发现一个有趣的现象。</p>
+<p>尽管卡塔尔拥有自己的国际机场、航空公司和空中交通服务设施，其所在区域却长期处于巴林飞行情报区（Bahrain FIR，OBBB）的框架之内。</p>
+<p>历史上，卡塔尔曾将其主权领空内相关空中航行服务的提供职责委托给巴林。这种安排在国际民航体系中并不罕见。</p>
+<p>根据《国际民用航空公约》附件11（Annex 11 — Air Traffic Services），国家之间可以通过协议，委托另一国家在本国领空内建立并提供空中交通服务。</p>
+<p>这里需要区分两个容易混淆的概念：</p>
+<div class="table-wrap"><table><thead><tr><th>概念</th><th>含义</th></tr></thead><tbody><tr><td>国家领空</td><td>国家领土及领海上空，涉及国家主权</td></tr><tr><td>飞行情报区（FIR）</td><td>为提供飞行情报服务和告警服务而划定的特定范围空域</td></tr></tbody></table></div>
+<p><strong>FIR的划分并不等同于国家领空的划分，空中交通服务职责的移交也不意味着领空主权的转移。</strong></p>
+<p>随着卡塔尔航空运输业的发展，以及多哈国际航空枢纽地位的提升，建立自身的飞行情报区逐渐成为卡塔尔完善空中航行服务体系的一项重要工作。</p>
+<p>2018年，卡塔尔开始推动建立多哈FIR及搜寻救援区（SRR）。</p>
+<p>2021年，ICAO理事会原则上同意卡塔尔的提议，并推动有关国家开展技术协调。</p>
+<p>2022年3月，ICAO正式同意建立多哈FIR，同时调整巴林FIR的范围，整个项目采取分阶段实施的方式。</p>
+<p>2025年3月，ICAO批准推进最后一个实施阶段，并确定于2026年11月26日正式实施。</p>
+<h3>多哈FIR建立时间线</h3>
+<div class="table-wrap"><table><thead><tr><th>时间</th><th>主要进展</th></tr></thead><tbody><tr><td>2018年</td><td>卡塔尔开始推动建立独立FIR</td></tr><tr><td>2021年6月</td><td>ICAO原则上同意相关提议</td></tr><tr><td>2022年3月11日</td><td>ICAO批准分阶段实施</td></tr><tr><td>2022年9月8日</td><td>Phase 1A正式实施</td></tr><tr><td>2023年3月23日</td><td>Phase 1B正式实施</td></tr><tr><td>2025年3月</td><td>ICAO批准推进Phase 2</td></tr><tr><td>2026年6月11日</td><td>发布完整实施相关AIC</td></tr><tr><td>2026年10月1日</td><td>计划发布相关航行情报资料</td></tr><tr><td>2026年11月26日</td><td>多哈FIR全面实施</td></tr></tbody></table></div>
+<p>从2018年开始推动，到2026年完成全部实施，整个过程持续了约八年。</p>
+<hr>
+<h2>02 / 一个FIR，三个实施节点</h2>
+<p>2022年7月14日，卡塔尔发布航空资料通报：</p>
+<blockquote><strong>AIC A 04/2022</strong><br><br>IMPLEMENTATION OF DOHA FLIGHT INFORMATION REGION (FIR) AND DOHA SEARCH AND RESCUE REGION (SRR)</blockquote>
+<p>该通报取代此前发布的AIC A 01/2022，详细列出了多哈FIR不同实施阶段的横向边界及垂直范围。</p>
+<p>通过这份文件，可以清楚地看到多哈FIR如何逐步扩大其服务职责范围。</p>
+<p>整个实施方案涉及两个地理区域，即Area A和Area B，并分为Phase 1A、Phase 1B及Phase 2三个实施节点。</p>
+<h3>Phase 1A</h3>
+<p><strong>实施日期：2022年9月8日</strong></p>
+<p>多哈FIR正式投入运行。</p>
+<p>在这一阶段，Area A和Area B的垂直范围均为：</p>
+<blockquote><strong>SFC — FL245</strong></blockquote>
+<p>卡塔尔开始承担相关范围内的空中交通服务职责，更高空域暂时保留原有服务安排。</p>
+<p>值得注意的是，这一阶段的实施距离2022年卡塔尔世界杯开幕仅两个多月。不过，多哈FIR的建立工作早在世界杯之前便已展开。</p>
+<h3>Phase 1B</h3>
+<p><strong>实施日期：2023年3月23日</strong></p>
+<p>Area A的垂直范围扩大至SFC—UNL，而Area B仍然维持SFC—FL245。</p>
+<p>至此，多哈FIR形成了一种具有阶段性特点的空域结构：不同地理区域具有不同的垂直上限。</p>
+<h3>Phase 2</h3>
+<p><strong>实施日期：2026年11月26日</strong></p>
+<p>Area B内原由巴林FIR负责的FL245以上相关空域正式划入多哈FIR。</p>
+<p>至此，Area A与Area B的垂直范围实现统一。</p>
+<h3>各阶段空域范围对比</h3>
+<div class="table-wrap"><table><thead><tr><th>实施阶段</th><th>Area A</th><th>Area B</th></tr></thead><tbody><tr><td>Phase 1A</td><td>SFC–FL245</td><td>SFC–FL245</td></tr><tr><td>Phase 1B</td><td>SFC–UNL</td><td>SFC–FL245</td></tr><tr><td>Phase 2</td><td>SFC–UNL</td><td>SFC–UNL</td></tr></tbody></table></div>
+<p><em>注：SFC表示地面，UNL表示无限高度，FL245表示以标准气压为基准的24500英尺飞行高度层。</em></p>
+<p><em>资料来源：Qatar AIC A 04/2022、AIC 10/2026。</em></p>
+<hr>
+<h2>03 / 同一片天空，为何属于两个不同的FIR？</h2>
+<p>多哈FIR建立过程中，最值得关注的细节是<strong>FL245</strong>。</p>
+<p>我们通常习惯在二维航图上观察FIR边界，却容易忽略空域实际上是一个三维空间。</p>
+<p>在Phase 1B实施之后，卡塔尔北部相关国际水域上空的Area B，存在着不同FIR之间的垂直职责划分。</p>
+<div class="table-wrap"><table><thead><tr><th>Area B垂直范围</th><th>完整实施前</th><th>完整实施后</th></tr></thead><tbody><tr><td>FL245以上</td><td>Bahrain FIR（OBBB）</td><td>Doha FIR（OTDF）</td></tr><tr><td>SFC至FL245</td><td>Doha FIR（OTDF）</td><td>Doha FIR（OTDF）</td></tr></tbody></table></div>
+<p>也就是说，在同一个地理位置上方，航空器所处的高度不同，其所在的FIR也可能不同。</p>
+<p>这种空域结构对于飞行计划、空域识别及空中交通服务协调都有实际影响。</p>
+<p>对航行情报人员而言，它还涉及一个更加具体的问题：</p>
+<p><strong>如果一项航空活动同时影响两个FIR的垂直范围，相关NOTAM应该如何发布？</strong></p>
+<h3>卡塔尔AIP中的特殊规定</h3>
+<p>查阅2024年10月31日生效的卡塔尔AIP GEN 3.1，可以找到关于这一问题的明确说明。</p>
+<p>其规定，由卡塔尔国际航行通告室（NOF）发布的NOTAM，如果包含超出多哈FIR当时垂直上限的空域信息，则由巴林国际航行通告室重新发布。</p>
+<p>这种发布机制与当时的FIR职责划分直接相关。</p>
+<p>举例来说，假设Area B内存在一项垂直范围为SFC至FL300的航空活动。</p>
+<p>按照当时的FIR结构，其影响范围可能同时涉及多哈FIR与巴林FIR，因此需要考虑两国航行通告室之间的情报发布安排。</p>
+<p>这也是为什么在分析空域类NOTAM时，除了横向坐标、Q行和A项之外，还必须结合F项、G项以及相关FIR的实际垂直范围。</p>
+<h3>NOTAM系列也曾发生变化</h3>
+<p>2022年多哈FIR启用时，卡塔尔还发布了：</p>
+<blockquote><strong>AIRAC AIP SUP 27/2022</strong><br><br>IMPLEMENTATION OF THE NOTAM SERIES “A” FOR DOHA FIR</blockquote>
+<p>根据该补充资料，卡塔尔原有的G系列NOTAM调整为A系列，并从A0001/22开始编号。</p>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>调整内容</th></tr></thead><tbody><tr><td>原NOTAM系列</td><td>G系列</td></tr><tr><td>新NOTAM系列</td><td>A系列</td></tr><tr><td>起始编号</td><td>A0001/22</td></tr><tr><td>FIR位置代码</td><td>OTDF</td></tr><tr><td>初始覆盖高度</td><td>GND–FL245</td></tr><tr><td>实施日期</td><td>2022年9月8日</td></tr></tbody></table></div>
+<p>由此可见，建立新的FIR不仅涉及空域结构，也可能带来航行情报发布体系的调整。</p>
+<hr>
+<h2>04 / 从AIC到AIRAC：最后一次空域调整</h2>
+<p>2026年3月19日，卡塔尔发布AIC A 03/2026，公布多哈FIR及SRR完整实施的相关安排。</p>
+<p>同年6月11日，卡塔尔发布重新编排后的航空资料通报：</p>
+<blockquote><strong>AIC 10/2026</strong><br><br>FULL IMPLEMENTATION OF DOHA FLIGHT INFORMATION REGION (FIR) AND DOHA SEARCH AND RESCUE REGION (SRR)</blockquote>
+<p>与2022年的AIC相比，这份文件中最值得关注的是垂直范围的描述。</p>
+<blockquote><strong>FIR vertical limits: SFC TO UNL</strong></blockquote>
+<p>原先分别描述、具有不同垂直上限的空域，在完整实施方案中被统一起来。</p>
+<p>通报同时明确，具体实施将通过AIRAC航行情报出版物发布，计划生效日期为2026年11月26日。</p>
+<p>根据ICAO此前确定的实施安排，有两个日期尤其重要。</p>
+<div class="table-wrap"><table><thead><tr><th>日期</th><th>工作内容</th></tr></thead><tbody><tr><td>2026年10月1日</td><td>相关航行情报资料计划发布日期</td></tr><tr><td>2026年11月26日</td><td>资料生效及Phase 2实施日期</td></tr></tbody></table></div>
+<p><strong>56天，两个AIRAC周期。</strong></p>
+<p>对于涉及FIR边界、ATS航路、管制扇区及通信频率的大规模调整，这段时间为航空公司、空管机构、航图制作机构、导航数据库供应商和飞行计划服务商提供了必要的准备窗口。</p>
+<hr>
+<h2>05 / 一份NOTAM，揭开大型空域调整的细节</h2>
+<p>2026年10月1日，卡塔尔发布航行通告A1071/26。</p>
+<p>这是一份针对永久性AIRAC AIP AMDT 02/2026发布的Trigger NOTAM。</p>
+<h3>A1071/26 关键字段节选</h3>
+<blockquote>A1071/26<br><br>E) TRIGGER NOTAM - PERM AIRAC AIP AMDT 02/2026 WEF 26 NOV 2026.</blockquote>
+<p><em>原文节选，完整内容见卡塔尔民航局NOTAM清单。</em></p>
+<p>从这份航行通告中，可以看到此次资料修订涉及的范围远超FIR边界本身。</p>
+<h3>空域结构及管制扇区</h3>
+<div class="table-wrap"><table><thead><tr><th>空域或管制扇区</th><th>变化类型</th></tr></thead><tbody><tr><td>DOHA FIR</td><td>横向及垂直范围修订</td></tr><tr><td>DOHA ACC NORTH LOW SECTOR</td><td>范围修订</td></tr><tr><td>DOHA ACC SOUTH SECTOR</td><td>范围修订</td></tr><tr><td>DOHA CTA1</td><td>范围修订</td></tr><tr><td>DOHA ACC NORTH HIGH SECTOR</td><td>新增</td></tr></tbody></table></div>
+<p>新增北部高空管制扇区，是此次资料调整中值得关注的一项内容，与卡塔尔接管相关高空空域的背景相吻合。</p>
+<h3>ATS航路调整</h3>
+<p>此次AIRAC修订涉及24条既有ATS航路的修改，并包含航路新增、撤销及重新命名。</p>
+<div class="table-wrap"><table><thead><tr><th>变化类型</th><th>涉及航路</th></tr></thead><tbody><tr><td>新增</td><td>L557、N702</td></tr><tr><td>撤销</td><td>P699</td></tr><tr><td>重新命名</td><td>M600 → P320</td></tr><tr><td>修订</td><td>A453、B415、B457、L602、L681、L704、L721、L768、M430、M444、M556、M677、M708、M722、N300、N572、P430、P550、P559、P693、P700、P713、R659、T800</td></tr></tbody></table></div>
+<h3>航路点及等待程序</h3>
+<div class="table-wrap"><table><thead><tr><th>变化类型</th><th>涉及内容</th></tr></thead><tbody><tr><td>新增指定点</td><td>TAMVA、TAGLO</td></tr><tr><td>新增航路等待程序</td><td>ORLUP</td></tr><tr><td>修订</td><td>既有航路等待程序</td></tr><tr><td>修订</td><td>与指定点连接的ATS航路</td></tr></tbody></table></div>
+<p>除此之外，资料修订还涉及：</p>
+<ul><li>主要、备用及应急通信频率；</li><li>飞行速度与高度要求；</li><li>标准航路表；</li><li>ENR航图及AC航图。</li></ul>
+<p>从A1071/26可以看出，修改一个FIR的边界，并不是简单地在AIP ENR 2.1中更新一组坐标。</p>
+<p>FIR、CTA、ACC管制扇区、ATS航路、指定点、通信频率及相关航图，本身就是一套相互关联的航行资料体系。</p>
+<p><strong>此次Trigger NOTAM实际上提供了一份观察大型空域调整的资料变更清单。</strong></p>
+<hr>
+<h2>写在最后</h2>
+<p>从2022年的AIC A 04/2022，到2026年的AIC 10/2026，再到A1071/26，几份航行情报资料记录了多哈FIR逐步形成的过程。对照不同阶段的文件，最直观的变化是Area B的垂直范围由SFC—FL245扩大至SFC—UNL。但在这项变化背后，是多个国家之间的运行协调、空中交通服务职责的移交，以及整个航行情报体系的同步更新。</p>
+<p>平时，我们在航路图上看到的FIR边界，往往只是一条线；在航行通告中，它也可能只是一个四字代码。真正改变这条线，却可能需要数年的准备。多哈FIR的建立，为我们理解国际民航空域管理及航行情报体系提供了一个难得的现实案例。</p>
+<p>2026年11月26日，这项历时多年的空域调整终于完成。<strong>而OTDF这个四字代码，也由此具有了更加完整的含义。</strong></p>]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[芬兰自动化 RCR / SNOWTAM 发布模式]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-5</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-5</guid>
+      <pubDate>Sat, 21 Nov 2026 12:55:22 GMT</pubDate>
+      <description><![CDATA[芬兰自动化 RCR / SNOWTAM 体系 官方运行模式 根据芬兰 AIP AD 1.2： Finavia 运营的机场网络使用统一的跑道状况报告系统。 Lappeenranta（EFLP）也使用该系统。 系统将跑道检查结果转换为结构化 RCR。 RCR 用于生成 SNOWTAM 和 ATIS。 在适用情况下，SNOWTAM 和 ATIS 可以由系统自动生成和实时发布。 芬兰已经建立从跑道现场检查]]></description>
+      <content:encoded><![CDATA[<h2>芬兰自动化 RCR / SNOWTAM 体系</h2>
+<h3>官方运行模式</h3>
+<p class="lede">根据芬兰 AIP AD 1.2：</p>
+<ul><li>Finavia 运营的机场网络使用统一的跑道状况报告系统。</li><li>Lappeenranta（EFLP）也使用该系统。</li><li>系统将跑道检查结果转换为结构化 RCR。</li><li>RCR 用于生成 SNOWTAM 和 ATIS。</li><li>在适用情况下，SNOWTAM 和 ATIS 可以由系统自动生成和实时发布。</li></ul>
+<p>芬兰已经建立从跑道现场检查、RCR 生成到 SNOWTAM 和 ATIS 发布的数据处理链路。</p>
+<p>需要注意，统一自动化系统并非适用于芬兰所有机场，其他机场应结合 AIP AD 1.2 和各机场 AD 2.7 第 5 项（RMK）判断具体报告方式。</p>
+<h3>主要参与单位及职责</h3>
+<ul><li><strong>机场运营方：</strong> 负责跑道检查和数据采集。</li><li><strong>跑道检查人员：</strong> 负责污染物识别和状况评估。</li><li><strong>RCR 系统：</strong> 负责数据处理和结构化报告生成。</li><li><strong>AIS / NOF：</strong> 负责航空情报发布和分发。</li><li><strong>ATS 单位：</strong> 负责运行信息及相关信息发布。</li><li><strong>航空公司：</strong> 获取跑道状况信息并用于运行决策。</li></ul>
+<h2>芬兰机场报告模式</h2>
+<h3>统一自动化 RCR 系统</h3>
+<p>Finavia 运营机场及 Lappeenranta（EFLP）使用统一 RCR 系统，生成 SNOWTAM 和 ATIS，并支持自动发布。</p>
+<p><strong>Finavia 运营机场：</strong></p>
+<ul><li>Helsinki-Vantaa（赫尔辛基万塔）：EFHK</li><li>Halli（哈利）：EFHA</li><li>Ivalo（伊瓦洛）：EFIV</li><li>Joensuu（约恩苏）：EFJO</li><li>Jyväskylä（于韦斯屈莱）：EFJY</li><li>Kajaani（卡亚尼）：EFKI</li><li>Kemi-Tornio（凯米-托尔尼奥）：EFKE</li><li>Kittilä（基蒂莱）：EFKT</li><li>Kokkola-Pietarsaari（科科拉-皮耶塔尔萨里）：EFKK</li><li>Kuopio（库奥皮奥）：EFKU</li><li>Kuusamo（库萨莫）：EFKS</li><li>Mariehamn（玛丽港）：EFMA</li><li>Oulu（奥卢）：EFOU</li><li>Pori（波里）：EFPO</li><li>Rovaniemi（罗瓦涅米）：EFRO</li><li>Savonlinna（萨翁林纳）：EFSA</li><li>Tampere-Pirkkala（坦佩雷-皮尔卡拉）：EFTP</li><li>Turku（图尔库）：EFTU</li><li>Utti（乌蒂）：EFUT</li><li>Vaasa（瓦萨）：EFVA</li></ul>
+<p><strong>其他纳入统一系统的机场：</strong></p>
+<ul><li>Lappeenranta（拉彭兰塔）：EFLP</li></ul>
+<h3>ATS 按需发布模式</h3>
+<p><strong>Seinäjoki（塞伊奈约基）：EFSI</strong></p>
+<p>EFSI 使用 RCR 系统，RCR 用于生成 SNOWTAM 和 ATIS，由 ATS 单位根据需要处理和发布。</p>
+<p>主要特点：</p>
+<ul><li>跑道状况评估结合机场运行时间和航班计划进行。</li><li>通常不会常态化发布 SNOWTAM。</li><li>ATS 运行期间可通过 ATIS 或无线电获取跑道状况。</li><li>信息发布与 ATS 服务时间及实际运行需求有关。</li></ul>
+<h3>未列出特殊报告安排的机场</h3>
+<p><strong>Enontekiö（埃农泰基厄）：EFET</strong></p>
+<p>AD 2.7 第 5 项未列出额外报告安排。</p>
+<p><strong>Mikkeli（米凯利）：EFMI</strong></p>
+<p>AD 2.7 第 5 项 RMK 为 NIL，未列出额外报告安排。</p>
+<p>需要注意，未列出特殊安排不代表机场不开展 RCR 评估或不发布 SNOWTAM，具体发布方式仍需进一步核实。</p>
+<h3>机场报告模式总结</h3>
+<ul><li><strong>统一自动化系统：</strong> Finavia 运营机场、EFLP。统一处理 RCR，生成 SNOWTAM 和 ATIS。</li><li><strong>ATS 按需发布：</strong> EFSI。ATS 根据运行需要处理和发布。</li><li><strong>未列出特殊安排：</strong> EFET、EFMI。AD 2.7 未提供额外发布流程。</li></ul>
+<h2>自动化工作流程</h2>
+<p>芬兰 RCR / SNOWTAM 自动化流程主要包括：</p>
+<ol><li>跑道检查人员开展现场检查。</li><li>采集污染物类型、覆盖范围和深度等信息。</li><li>根据 RCAM 确定各跑道三分段 RWYCC。</li><li>形成结构化 RCR。</li><li>系统根据 RCR 生成 SNOWTAM。</li><li>利用同一数据源生成或更新 ATIS。</li><li>跑道状况发生显著变化时触发更新。</li><li>通过 AIS / NOF 和航空固定通信体系完成信息分发。</li></ol>
+<p><strong>核心原则：人工负责现场检查和专业评估，系统负责数据处理、规则校验及报告生成。</strong></p>
+<h2>关键技术</h2>
+<h3>RWYCC 与 TOSC</h3>
+<ul><li><strong>RWYCC：</strong> 跑道状况代码，取值为 0—6，主要用于着陆性能评估。</li><li><strong>TOSC：</strong> 起飞方向跑道表面状况信息，用于起飞运行评估。</li><li>跑道按照三个区域分别评估，各区域可以具有不同的 RWYCC。</li></ul>
+<h3>SNOWTAM 自动生成</h3>
+<p>系统以 RCR 为核心数据源，将跑道编号、评估时间、RWYCC、污染物类型、覆盖范围和深度等信息映射至 SNOWTAM 标准字段。</p>
+<p>自动生成过程包括：</p>
+<ul><li>数据检查。</li><li>格式转换。</li><li>逻辑校验。</li><li>报文生成。</li></ul>
+<p>SNOWTAM 最长有效期为 8 小时；跑道状况发生显著变化时，应按照适用程序及时更新。</p>
+<h3>ATIS 自动联动</h3>
+<p>RCR 同时用于生成 SNOWTAM 和 ATIS，减少不同信息渠道重复录入造成的数据差异。</p>
+<h3>国际分发</h3>
+<ul><li><strong>AIS / NOF：</strong> 航空情报发布和管理。</li><li><strong>AFTN / AMHS：</strong> 航空情报报文传输。</li><li><strong>AIXM：</strong> 航空情报结构化交换。</li><li><strong>Digital NOTAM：</strong> NOTAM 数字化表达。</li><li><strong>SWIM：</strong> 航空信息共享与交换。</li></ul>
+<p>需要区分：RCR 自动化不代表已经全面采用 AIXM 或 SWIM，后两者属于进一步数字化发展的方向。</p>
+<h2>借鉴价值</h2>
+<h3>借鉴价值</h3>
+<p>芬兰模式值得借鉴的五点：</p>
+<ul><li><strong>统一 RCR 数据模型：</strong> 建立跑道状况统一数据源。</li><li><strong>SNOWTAM 自动编报：</strong> 减少人工录入和格式错误。</li><li><strong>ATIS 自动联动：</strong> 保证不同信息渠道的数据一致性。</li><li><strong>变化检测机制：</strong> 根据跑道状况变化及时更新。</li><li><strong>分层发布模式：</strong> 根据机场运行条件采用自动发布或 ATS 按需发布。</li></ul>
+<p>建议优先建设 RCR 数据模型、SNOWTAM 自动编报、规则校验和人工复核机制，再逐步扩展 ATIS 联动、Digital NOTAM、AIXM 和 SWIM。</p>
+<h2>结论</h2>
+<p>芬兰自动化 RCR / SNOWTAM 模式的核心，是建立以 RCR 为中心的跑道状况数据处理体系。</p>
+<p>其主要特点是：</p>
+<ul><li>机场人员负责现场检查和状况评估。</li><li>统一系统将检查结果转换为结构化 RCR。</li><li>根据 RCR 自动生成 SNOWTAM 和 ATIS。</li><li>根据跑道状况变化触发信息更新。</li><li>通过 AIS / NOF 等体系完成信息分发。</li><li>不同机场根据运营条件采用不同发布模式。</li></ul>
+<p>最值得借鉴的三个方向是：</p>
+<ol><li>RCR 结构化管理。</li><li>SNOWTAM 与 ATIS 自动联动。</li><li>基于跑道状况变化的自动更新机制。</li></ol>
+<h2>官方参考资料</h2>
+<p><strong>芬兰 AIP AD 1.2</strong></p>
+<p>主要内容：跑道状况评估、RCR、RWYCC、TOSC、SNOWTAM 和 ATIS。</p>
+<p><a href="https://www.ais.fi/eaip/003-2026_2026_06_11/eAIP/EF-AD%201.2-en-GB.html" target="_blank" rel="noopener noreferrer">https://www.ais.fi/eaip/003-2026_2026_06_11/eAIP/EF-AD%201.2-en-GB.html</a></p>
+<p><strong>Finavia 官方机场网络</strong></p>
+<p>主要内容：运营机场名单。</p>
+<p><a href="https://www.finavia.fi/en" target="_blank" rel="noopener noreferrer">https://www.finavia.fi/en</a></p>
+<p><strong>Finland Winter Operations Bulletin 2026/2027</strong></p>
+<p>主要内容：冬季运行、RWYCC、RCAM 和 SNOWTAM。</p>
+<p><a href="https://www.traficom.fi/files/media/file/Winter_Operations_Bulletin_2026_2027.pdf" target="_blank" rel="noopener noreferrer">https://www.traficom.fi/files/media/file/Winter_Operations_Bulletin_2026_2027.pdf</a></p>
+<p><strong>芬兰 AIC A 006/2026</strong></p>
+<p>主要内容：2026/2027 冬季雪情计划、机场除冰材料及相关运行安排。</p>
+<p><strong>ICAO PANS-AIM Doc 10066、Annex 14 Volume I、Doc 9981 PANS-Aerodromes</strong></p>
+<p>主要内容：SNOWTAM 标准、机场跑道状况评估和 GRF 程序。</p>
+<hr>]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[欧控成员国及周边国家AIRAC出版核查]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-4</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-4</guid>
+      <pubDate>Sat, 21 Nov 2026 11:25:54 GMT</pubDate>
+      <description><![CDATA[欧控推出的 AIRAC出版核查 核心是为航空用户及行业提供最新的航空信息服务发行动态，助力其掌握可能影响空中交通服务航线网络变化的信息；该服务通过实时更新，涵盖ECAC成员国及周边国家3个AIRAC周期的参考文档信息，主要是各国AIP AMDT更新情况。 绿色表示航路之外的修订，包括进离场程序 黄色表示ATS航路或FRA修订 红色表示待确认 NIL表示没有修订 此页面可供导航数据库修订提交前参考：]]></description>
+      <content:encoded><![CDATA[<p class="lede">欧控推出的<a href="https://www.eurocontrol.int/directory/national-airac-publication-review" target="_blank" rel="noopener noreferrer">AIRAC出版核查</a>核心是为航空用户及行业提供最新的航空信息服务发行动态，助力其掌握可能影响空中交通服务航线网络变化的信息；该服务通过实时更新，涵盖ECAC成员国及周边国家3个AIRAC周期的参考文档信息，主要是各国AIP AMDT更新情况。<br>绿色表示航路之外的修订，包括进离场程序<br>黄色表示ATS航路或FRA修订<br>红色表示待确认<br>NIL表示没有修订<br>此页面可供导航数据库修订提交前参考：需核对涉及国家的修订情况，至少要确保公司AIP订阅内容与此页面一致；同时需查阅各国/地区发布的TRIGGER NOTAM，确认已获取最新修订文件更新。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[美国机场消防等级查询指南]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-3</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-3</guid>
+      <pubDate>Sat, 21 Nov 2026 11:19:53 GMT</pubDate>
+      <description><![CDATA[Step 1 登录 FAA 网站，按照 Airports - Airport Safety 找到 Aircraft Rescue and Fire Fighting (ARFF) 。 Step 2 进入相关页面后会发现涉及的文件特别多，什么都不用看，直接网页往下拉就可以看到 Part 139 Airports and Requirements 这部分。 Step 3 只是查询某机场消防等级，那直接]]></description>
+      <content:encoded><![CDATA[<h3>Step 1</h3>
+<p class="lede">登录<a href="https://www.faa.gov/" target="_blank" rel="noopener noreferrer">FAA</a>网站，按照 Airports - Airport Safety 找到 <a href="https://www.faa.gov/airports/airport_safety/aircraft_rescue_fire_fighting" target="_blank" rel="noopener noreferrer">Aircraft Rescue and Fire Fighting (ARFF)</a>。</p>
+<h3>Step 2</h3>
+<p>进入相关页面后会发现涉及的文件特别多，什么都不用看，直接网页往下拉就可以看到 Part 139 Airports and Requirements 这部分。</p>
+<h3>Step 3</h3>
+<p>只是查询某机场消防等级，那直接点击<a href="https://www.faa.gov/airports/airport_safety/part139_cert/part_139_airport_certification_status_list" target="_blank" rel="noopener noreferrer">Part 139 Airport Certification Status List</a> ，点击进入之后会下载一个相关Excel表格。</p>
+<h3>Step 4</h3>
+<p>有时一些机场会因夜间无宽体航班、大型飞机当日停飞或消防车辆或人员短时不可用，发布临时降级的NOTAM，如涉及不正常航班（如备降到不常用备降场）还需要查询NOTAM，防止机场消防等级不满足飞机最低运行要求。</p>
+<h3>Step 5</h3>
+<p>其他内容点击具体条款查看即可。例如<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-139/subpart-D/section-139.315" target="_blank" rel="noopener noreferrer">139.315</a>定义了各等级（Index A–E）如何根据飞机长度和起降架次确定消防等级。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[PAFA 塔台及终端雷达进近管制临时调整运行时间]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-2</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-2</guid>
+      <pubDate>Sat, 21 Nov 2026 10:51:48 GMT</pubDate>
+      <description><![CDATA[根据FAA安克雷奇区域管制中心（Anchorage ARTCC）交通管理官泰勒·布莱克威尔（Tyler Blackwell）于2026年10月15日向空中交通管制系统指挥中心（ATCSCC）发布的备忘录，费尔班克斯国际机场塔台及终端雷达进近管制（FAI Tower/TRACON）将临时调整日常运行时间。 运营时间调整自2026年10月18日起，直至另行通知，FAI塔台及终端雷达进近管制将由原本的2]]></description>
+      <content:encoded><![CDATA[<p class="lede">根据FAA安克雷奇区域管制中心（Anchorage ARTCC）交通管理官泰勒·布莱克威尔（Tyler Blackwell）于2026年10月15日向空中交通管制系统指挥中心（ATCSCC）发布的备忘录，费尔班克斯国际机场塔台及终端雷达进近管制（FAI Tower/TRACON）将临时调整日常运行时间。<br><strong>运营时间调整自2026年10月18日起，直至另行通知，FAI塔台及终端雷达进近管制将由原本的24小时全天候运行，临时调整为每日阿拉斯加当地时间06:00至22:00运行。在每日22:00至次日06:00的关闭时段内，费尔班克斯国际机场将作为无塔台机场运行。</strong></p>
+<h3>关闭时段（22:00 - 06:00）的运行影响与替代方案</h3>
+<p>在每日塔台关闭期间，飞行员及航空运营方需特别注意以下运行变化：</p>
+<h3>IFR服务</h3>
+<ul><li>FAI塔台及终端雷达进近管制服务暂停，转由安克雷奇区域管制中心提供IFR进离场管制服务，包括进近和离场许可。</li><li>由于安克雷奇区域管制中心在FAI地面缺乏可靠的甚高频（VHF）信号覆盖，IFR离场许可和取消信息将通过FAI飞行服务站（FSS）使用 122.2 MHz 频率进行中继转发。</li></ul>
+<h3>本地交通协调与气象信息获取</h3>
+<ul><li>FAI飞行服务站（FSS）无法在通用交通咨询频率（CTAF 118.3 MHz）上进行收发。飞行员需自行使用CTAF进行本地交通协调，并获取机场运营部门关于机场施工及除雪作业的信息。</li><li>FAI自动地面气象观测系统（ASOS）不具备语音广播功能，实时气象观测信息需通过无线电向安克雷奇区域管制中心或FAI飞行服务站获取。</li></ul>
+<h3>助航灯光与进近程序限制</h3>
+<ul><li>飞行员控制跑道和进近灯光系统（PCL）将不可用，灯光亮度将根据终端机场预报（TAF）中的气象条件预设为所需的最高强度。</li><li>更改 ILS 配置及进近灯光设置的能力将受到限制。</li><li>由于无法支持所需的发电机运行，II类/III类精密进近程序将暂停使用。</li></ul>
+<h3>航班延误评估与信息通报</h3>
+<p>FAA评估认为，此次运营时间调整预计不会造成航班延误，也无需采取交通管理措施（TMI）或进行飞行校验（Flight Check）。此外，自动终端情报服务（ATIS）将向飞行员播报FAI塔台/TRACON关闭的相关信息以及进离场和IFR取消指引；航行通告（NOTAM）也将明确告知关闭时段内D类空域（Class D）空中交通管制服务不可用的情况。</p>
+<blockquote>!FAI 11/064 FAI SVC TWR CLSD TWR 118.3 NOW CTAF CLASS D TERMINAL RADAR SERVICE AREA SER INVOLVING VFR ACFT NOT AVBL CTC FAIRBANKS FSS FOR CLR DELIVERY ON 122.2 DLY 0700-1500 2611020700-2703141500</blockquote>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

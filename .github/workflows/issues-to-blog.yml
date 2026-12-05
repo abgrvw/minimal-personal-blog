@@ -33,11 +33,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- content.json; then
+          if [ -z "$(git status --porcelain -- content.json feed.xml)" ]; then
             echo "No content changes."
           else
-            git add content.json
-            git commit -m "content: sync posts from GitHub Issues"
+            git add content.json feed.xml
+            git commit -m "content: sync posts from GitHub Issues and RSS feed"
             git pull --rebase origin main
             git push
           fi

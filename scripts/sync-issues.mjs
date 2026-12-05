@@ -11,11 +11,17 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const { esc, markdownBlocks } = require('../assets/render.js');
 
 const repo = process.env.GITHUB_REPOSITORY;
 const token = process.env.GITHUB_TOKEN;
 const api = (process.env.GITHUB_API_URL || 'https://api.github.com').replace(/\/$/, '');
+const SITE_URL = 'https://abgrvw.vercel.app';
 const contentPath = path.resolve(process.cwd(), 'content.json');
+const feedPath = path.resolve(process.cwd(), 'feed.xml');
 
 if (!repo || !token) {
   console.error('GITHUB_REPOSITORY and GITHUB_TOKEN are required.');
@@ -53,6 +59,7 @@ function toPost(issue) {
     slug: slug,
     title: String(issue.title || 'Untitled').trim(),
     date: String(issue.created_at || '').slice(0, 10) + ' · ' + readingMinutes(body) + ' min read',
+    publishedAt: String(issue.created_at || new Date().toISOString()),
     body: body,
     tags: tagNames(issue),
     issueNumber: issue.number,
@@ -80,6 +87,44 @@ async function fetchIssues() {
   return all;
 }
 
+function cdata(value) {
+  return '<![CDATA[' + String(value == null ? '' : value).replace(/]]>/g, ']]]]><![CDATA[>') + ']]>';
+}
+
+function rfc822(value) {
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? new Date().toUTCString() : d.toUTCString();
+}
+
+function buildFeed(data, posts) {
+  var items = posts.map(function (p) {
+    var link = SITE_URL + '/post?slug=' + encodeURIComponent(p.slug || '');
+    var html = markdownBlocks(p.body).join('\n');
+    var plain = html.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+    return ''
+      + '    <item>\n'
+      + '      <title>' + cdata(p.title) + '</title>\n'
+      + '      <link>' + esc(link) + '</link>\n'
+      + '      <guid isPermaLink="true">' + esc(link) + '</guid>\n'
+      + '      <pubDate>' + rfc822(p.publishedAt) + '</pubDate>\n'
+      + '      <description>' + cdata(plain.slice(0, 200)) + '</description>\n'
+      + '      <content:encoded>' + cdata(html) + '</content:encoded>\n'
+      + '    </item>';
+  }).join('\n');
+
+  return '<?xml version="1.0" encoding="UTF-8"?>\n'
+    + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">\n'
+    + '  <channel>\n'
+    + '    <title>' + cdata(data.siteName || 'Diary') + '</title>\n'
+    + '    <link>' + SITE_URL + '/</link>\n'
+    + '    <description>' + cdata((data.siteName || 'Diary') + ' 的日记') + '</description>\n'
+    + '    <language>zh-CN</language>\n'
+    + '    <atom:link href="' + SITE_URL + '/feed.xml" rel="self" type="application/rss+xml"/>\n'
+    + items + '\n'
+    + '  </channel>\n'
+    + '</rss>\n';
+}
+
 const data = JSON.parse(fs.readFileSync(contentPath, 'utf8'));
 const issues = await fetchIssues();
 const published = issues
@@ -91,6 +136,8 @@ const published = issues
 
 data.writings = published;
 fs.writeFileSync(contentPath, JSON.stringify(data, null, 2) + '\n');
+fs.writeFileSync(feedPath, buildFeed(data, published));
 
 console.log('Published from Issues: ' + published.length + ' (manual posts are not kept)');
+console.log('Feed written: ' + feedPath);
 published.forEach(function (p) { console.log('  - #' + p.issueNumber + ' ' + p.title + ' -> ' + p.slug); });

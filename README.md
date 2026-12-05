@@ -87,6 +87,14 @@ Issue 上除了 `blog` 之外，**再加任意自定义标签就是文章的 tag
 
 表格内同样可以用 `**加粗**`、链接等行内格式。标题层级与 GitHub 保持一致：`#` → 一级、`##` → 二级、`###` → 三级。
 
+### RSS 订阅
+
+站点自动生成 `feed.xml`，订阅地址：**https://abgrvw.vercel.app/feed.xml**。每条包含文章全文 HTML（含表格、图片、加粗等），在 Feedly、Inoreader、Reeder 等阅读器里直接粘贴这个地址即可订阅。
+
+- feed 由 GitHub Action 在同步 Issue 时一并生成，新增/修改/删除文章后自动更新，不需要手动维护。
+- 页脚有低调的 RSS 链接；页面 `<head>` 里也加了 `<link rel="alternate">`，支持阅读器自动发现。
+- 复用 `assets/render.js` 的渲染函数生成正文，所以网页和 RSS 的排版规则完全一致。
+
 ## 改站点信息
 
 首页只显示站点名（`siteName`）和日记列表；`content.json` 里的 `avatar` / `bio` / `quote` / `social` / `albums` 目前不会展示。站点名在 `content.json` 里改（GitHub 网页点 ✏️ 编辑），提交后 Vercel 自动部署。日记列表完全由带 `blog` 标签的 Issue 生成；`content.json` 里的 `writings` 会在每次同步时被覆盖，手工写入的文章会被清掉。
@@ -97,6 +105,7 @@ Issue 上除了 `blog` 之外，**再加任意自定义标签就是文章的 tag
 .
 ├── index.html / post.html / photos.html   # 页面外壳，读取 content.json 渲染
 ├── content.json                           # 站点信息 + 相册 + 同步后的文章
+├── feed.xml                               # RSS 订阅源（同步时自动生成）
 ├── vercel.json                            # Vercel 配置
 ├── .github/workflows/issues-to-blog.yml   # Issue 事件触发同步与 push
 ├── scripts/sync-issues.mjs                # Issue -> content.json 同步脚本

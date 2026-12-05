@@ -258,7 +258,8 @@ function renderAll(data, page, slug) {
   var footer = document.querySelector('[data-footer]');
   if (footer) {
     footer.innerHTML = '© ' + new Date().getFullYear() + ' ' + esc(data.siteName)
-      + ' · Built as a static site, hosted on Vercel.';
+      + ' · Built as a static site, hosted on Vercel.'
+      + ' · <a href="feed.xml">RSS</a>';
   }
 
   var title = data.siteName || 'Your Name';
@@ -269,4 +270,9 @@ function renderAll(data, page, slug) {
     title = 'Photos — ' + title;
   }
   document.title = title;
+}
+
+/* Reuse the same renderer from Node (feed generation) without duplicating Markdown logic. */
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { esc: esc, safeUrl: safeUrl, inlineMd: inlineMd, markdownBlocks: markdownBlocks };
 }
