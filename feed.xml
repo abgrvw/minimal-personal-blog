@@ -7,6 +7,46 @@
     <language>zh-CN</language>
     <atom:link href="https://abgrvw.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title><![CDATA[香港机场调整飞行计划申报程序，12月14日起实施]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-10</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-10</guid>
+      <pubDate>Wed, 09 Dec 2026 02:37:03 GMT</pubDate>
+      <description><![CDATA[2026年12月4日，香港民航处发布 AIP SUP 28/26 ，对香港国际机场（VHHH）离场航班的飞行计划提交及后续修改程序作出调整。 自2026年12月14日起，定期航班、非定期航班及通用航空的运营人均可通过航空固定电信网（AFTN）提交飞行计划，无需事先向香港航行情报管理中心（AIMC）注册。 此次调整不仅扩大了AFTN申报渠道的适用范围，也明确了航路变更、航班延误及飞行计划重新提交的处]]></description>
+      <content:encoded><![CDATA[<p class="lede">2026年12月4日，香港民航处发布 <strong>AIP SUP 28/26</strong>，对香港国际机场（VHHH）离场航班的飞行计划提交及后续修改程序作出调整。</p>
+<p>自2026年12月14日起，定期航班、非定期航班及通用航空的运营人均可通过航空固定电信网（AFTN）提交飞行计划，无需事先向香港航行情报管理中心（AIMC）注册。</p>
+<p>此次调整不仅扩大了AFTN申报渠道的适用范围，也明确了航路变更、航班延误及飞行计划重新提交的处理要求。</p>
+<h2>01｜全面开放AFTN飞行计划申报</h2>
+<p>香港航行情报管理中心（AIMC）是香港国际机场指定的空中交通服务报告室（ARO）。</p>
+<p>所有从香港国际机场起飞的IFR航班，均须将飞行计划及后续变更提交至AIMC，由其审核后分发至相关空中交通服务单位（ATS Units）。</p>
+<p>新程序实施后：</p>
+<ul><li>定期航班、非定期航班及通用航空均可使用AFTN申报；</li><li>无需提前向AIMC注册；</li><li>飞行计划及后续变更统一发送至 <strong>VHHHZPZA</strong>；</li><li>AIMC通过AFTN与运营人进行飞行计划核实。</li></ul>
+<p><img src="https://abgrvw.vercel.app/images/HKIAFPL流程.jpg" alt="图片说明"></p>
+<h2>02｜飞行计划报文如何编写？</h2>
+<p>如果运营人需要将飞行计划分发至特定收报单位，应按照香港AIP ENR 1.10第2.3.1段的要求，在报文正文前增加以 <code>AD</code> 开头的收报地址字段，以满足自动化处理要求。</p>
+<p>格式示意如下：</p>
+<blockquote>AD XXXXXXXX XXXXXXXX XXXXXXXX<br><br>(FPL-……<br><br>……<br><br>)</blockquote>
+<p>具体要求包括：</p>
+<ul><li>AD地址行须位于报文左括号之前；</li><li>每行以字符AD开头；</li><li>AD与各收报地址之间使用空格分隔；</li><li>每行最多填写7个收报地址。</li></ul>
+<p>需要注意的是，<strong>VHHHZPZA仍是飞行计划及后续变更报文的ARO收报地址</strong>，AD字段用于指定需要分发的特定收报单位。</p>
+<h2>03｜修改航路，必须取消原飞行计划</h2>
+<p>此次修订中，值得航空公司签派人员重点关注的是飞行计划修改要求。</p>
+<p>当飞行计划第15项（Field 15）涉及香港飞行情报区（Hong Kong FIR）内的航路变更时，运营人必须先取消原飞行计划，再提交新的飞行计划。</p>
+<p><img src="https://abgrvw.vercel.app/images/香港FIR航路变更流程.jpg" alt="图片说明"></p>
+<p>香港民航处明确指出，如果未取消原飞行计划便提交新的飞行计划，新飞行计划将不予处理。</p>
+<p>这里需要注意适用范围：该项航路变更要求针对的是 <strong>香港FIR内的航路</strong>，而非所有飞行计划第15项的修改。</p>
+<h2>04｜航班延误应使用DLA报文</h2>
+<p>对于未改变飞行日期（DOF）的航班延误，运营人应使用DLA报文，以便及时处理。</p>
+<p>不同报文的使用场景如下：</p>
+<div class="table-wrap"><table><thead><tr><th>报文</th><th>用途</th></tr></thead><tbody><tr><td>FPL</td><td>提交飞行计划</td></tr><tr><td>CHG</td><td>修改已提交飞行计划的相关内容</td></tr><tr><td>DLA</td><td>同一飞行日期内的航班延误</td></tr><tr><td>CNL</td><td>取消已提交的飞行计划</td></tr><tr><td>CNL + FPL</td><td>香港FIR内航路变更</td></tr></tbody></table></div>
+<p>所有通过AFTN提交的飞行计划变更报文，均应发送至 <strong>VHHHZPZA</strong>。</p>
+<h2>05｜运营人还需注意什么？</h2>
+<p>开放AFTN申报渠道，并不意味着非定期航班的运行申请程序发生改变。非定期航班仍须遵守香港AIP GEN 1.2及相关航空情报通报（AIC）规定的申请程序。</p>
+<p>此外，AIMC如需核实飞行计划内容，将通过AFTN联系航空运营人。因此，运营人必须确保用于提交飞行计划的AFTN地址处于有效监控状态，并及时响应相关查询，避免飞行计划处理延误。</p>
+<h2>06｜实施时间及后续安排</h2>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>文件编号</td><td>AIP SUP 28/26</td></tr><tr><td>发布日期</td><td>2026年12月4日</td></tr><tr><td>实施日期</td><td>2026年12月14日</td></tr><tr><td>适用机场</td><td>香港国际机场（VHHH）</td></tr><tr><td>收报地址</td><td>VHHHZPZA</td></tr><tr><td>是否需要预注册</td><td>否</td></tr><tr><td>有效期限</td><td>直至相关内容纳入香港AIP</td></tr></tbody></table></div>
+<p>此次调整的核心，是扩大飞行计划AFTN申报渠道的适用范围，同时规范报文分发、航路变更和延误处理程序。对于航空公司而言，需要重点检查飞行计划申报系统中的收报地址、AD字段格式，以及涉及香港FIR内航路变更时的报文发送逻辑。</p>]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[FAA 发布波音 777 卫星通信天线安装结构检查指令]]></title>
       <link>https://abgrvw.vercel.app/post?slug=issue-9</link>
       <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-9</guid>
