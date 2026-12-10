@@ -7,6 +7,74 @@
     <language>zh-CN</language>
     <atom:link href="https://abgrvw.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title><![CDATA[印度CDR航路使用指南：从航路公布到飞行计划申报]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-11</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-11</guid>
+      <pubDate>Thu, 10 Dec 2026 13:10:57 GMT</pubDate>
+      <description><![CDATA[在印度境内进行航路规划时，部分航路需要根据军事活动、空域分配和运行需求动态开放。 这类航路被称为 CDR（Conditional Route，条件航路） ，是印度灵活使用空域（Flexible Use of Airspace，FUA）体系的重要组成部分。 对于签派人员而言，航图上存在一条航路，并不意味着当天就可以使用这条航路。 01｜什么是CDR？ CDR是指在特定条件下可以规划或使用的ATS航路]]></description>
+      <content:encoded><![CDATA[<p class="lede">在印度境内进行航路规划时，部分航路需要根据军事活动、空域分配和运行需求动态开放。</p>
+<p>这类航路被称为 <strong>CDR（Conditional Route，条件航路）</strong>，是印度灵活使用空域（Flexible Use of Airspace，FUA）体系的重要组成部分。</p>
+<p>对于签派人员而言，航图上存在一条航路，并不意味着当天就可以使用这条航路。</p>
+<h2>01｜什么是CDR？</h2>
+<p>CDR是指在特定条件下可以规划或使用的ATS航路或航段。</p>
+<p>在传统空域管理模式下，民航航班往往需要绕飞军事活动空域。通过FUA机制，当相关空域满足释放条件时，民航航班可以按照规定使用预先公布的条件航路。</p>
+<p>这种运行方式可以减少不必要的绕飞，降低燃油消耗，提高空域利用效率。</p>
+<p><img src="https://abgrvw.vercel.app/images/CDR航路运行原理.png" alt="图片说明"></p>
+<p>CDR并不意味着航空器可以自由穿越限制空域，而是通过预先建立的航路结构，在规定条件下使用相关空域。</p>
+<h2>02｜CDR的三种类型</h2>
+<p>根据印度AIP ENR 1.9，印度将CDR划分为三个类别。</p>
+<p><img src="https://abgrvw.vercel.app/images/CDR三种类型对比.png" alt="图片说明"></p>
+<p><strong>CDR1（Permanently Plannable CDR）</strong></p>
+<p>在AIP公布的使用条件下，可以纳入飞行计划，但仍需检查NOTAM公布的临时关闭及其他限制信息。</p>
+<p>其开放条件可以是H24，也可以限定使用时间段或飞行高度层。</p>
+<p><strong>CDR2（Non-Permanently Plannable CDR）</strong></p>
+<p>非永久可规划条件航路。</p>
+<p>只有在AUP/UUP公布航路可用后，运营人才可以按照相应的开放时段、高度及其他限制条件，将其纳入飞行计划。</p>
+<p><strong>CDR3（Not Plannable CDR）</strong></p>
+<p>不可预先规划条件航路。</p>
+<p>不得预先纳入飞行计划，当相关空域具备开放条件时，ATC可以通过战术协调，为航空器提供相应的飞行许可。</p>
+<p>三类CDR之间最主要的区别，在于航路的可规划性及使用许可方式。</p>
+<h2>03｜印度CDR航路管理机制</h2>
+<p>印度FUA体系将空域管理（Airspace Management，ASM）划分为三个层级。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>管理方式</th><th>主要职责</th></tr></thead><tbody><tr><td>ASM Level 1</td><td>战略空域管理</td><td>制定空域政策、划设空域及使用规则</td></tr><tr><td>ASM Level 2</td><td>预战术空域管理</td><td>协调空域需求、制定并发布空域使用计划</td></tr><tr><td>ASM Level 3</td><td>战术空域管理</td><td>实时协调、空域释放及管制许可</td></tr></tbody></table></div>
+<p>其中，与CDR日常管理密切相关的两个机构分别为：</p>
+<ul><li><strong>NAMC（National Airspace Management Cell）</strong>：国家空域管理单元，负责全国空域使用信息的协调、汇总及发布。</li><li><strong>RAMC（Regional Airspace Management Cell）</strong>：区域空域管理单元，负责区域空域需求协调及分配。</li></ul>
+<p>通过这一机制，民航和军方可以根据实际运行需求动态分配空域资源。</p>
+<h2>04｜AUP与UUP发布机制</h2>
+<p>印度主要通过两类资料公布动态空域分配结果：</p>
+<ul><li><strong>AUP（Airspace Use Plan）</strong>：空域使用计划。</li><li><strong>UUP（Updated Airspace Use Plan）</strong>：更新后的空域使用计划。</li></ul>
+<p>AUP用于公布下一运行日的空域分配及条件航路可用情况，UUP则用于反映后续空域分配变化。</p>
+<p>根据印度AIP ENR 1.9，常规发布安排如下：</p>
+<div class="table-wrap"><table><thead><tr><th>时间（UTC）</th><th>工作内容</th></tr></thead><tbody><tr><td>D-1 05:30前</td><td>提交空域及CDR2使用需求</td></tr><tr><td>D-1 09:30前</td><td>RAMC发布AUP</td></tr><tr><td>D-1 10:30前</td><td>NAMC完成AUP汇总及网上发布</td></tr><tr><td>D-1 10:30后</td><td>运营人根据AUP提交或重新提交FPL</td></tr><tr><td>D-1 11:30、12:30</td><td>按需发布UUP</td></tr><tr><td>D 03:30—12:30</td><td>按需每小时发布UUP</td></tr></tbody></table></div>
+<p>其中，D代表运行当日，D-1代表运行前一日。</p>
+<p>AUP通常覆盖运行当日00:00—23:59 UTC。</p>
+<p><img src="https://abgrvw.vercel.app/images/印度AUPUUP发布时间轴.png" alt="图片说明"></p>
+<p>当军事活动取消、提前结束或空域使用需求发生变化时，可以通过UUP调整原有空域分配结果。</p>
+<p>UUP既可以增加CDR的可用时间，也可以取消此前公布的可用航段。因此，运营人需要持续关注最新发布的空域使用计划。</p>
+<h2>05｜实际案例：L639航路（CDR2）</h2>
+<p>L639是印度AIP ENR 3.2公布的一条RNP 10航路，由印度中部的Bhopal（BPL）向西延伸至RASKI。</p>
+<p>根据印度AIP公布的航路资料：</p>
+<p><img src="https://abgrvw.vercel.app/images/L639CDR2航路案例.png" alt="图片说明"></p>
+<p>AIP在L639的航路备注中明确规定：</p>
+<blockquote>Route available as CDR 2.</blockquote>
+<p>L639作为CDR2航路，其可用性由空域管理单元通过AUP/UUP公布。即使L639已经被收录在航空公司的航路数据库中，运营人也不能默认该航路可用。只有在最新AUP/UUP确认航路开放，并满足相应的时间、高度及其他运行条件后，才能将其纳入飞行计划。这也是CDR2与常规ATS航路在飞行计划申报方面的重要区别。</p>
+<h2>06｜如何在飞行计划中使用CDR？</h2>
+<p>在实际航路规划过程中，签派人员可以按照以下流程进行判断：</p>
+<ol><li>查询AIP ENR 3，确认航路结构、CDR类别及使用条件。</li><li>根据CDR类别，查询相应的航路可用性信息。</li><li>核对航空器预计通过航段的时间及飞行高度。</li><li>检查NOTAM及相关ATFM运行限制。</li><li>将符合规划条件的航段填入FPL Item 15。</li></ol>
+<p><img src="https://abgrvw.vercel.app/images/CDR航路规划判断流程.png" alt="图片说明"></p>
+<p>需要特别注意的是，CDR开放时间应结合航空器预计通过相关航段的时间进行判断，而不是仅以航班起飞时间为依据。</p>
+<p>如果最新UUP取消了相关CDR2航段的可用性，则需要重新评估航路方案，必要时修改飞行计划。</p>
+<h2>07｜相关资料在哪里查询？</h2>
+<p>印度CDR航路资料主要分布在以下航行情报及运行资料中。</p>
+<div class="table-wrap"><table><thead><tr><th>资料</th><th>主要用途</th></tr></thead><tbody><tr><td>AIP ENR 1.9</td><td>FUA机制、CDR分类及空域管理程序</td></tr><tr><td>AIP ENR 3.1 / 3.2</td><td>ATS航路及CDR使用条件</td></tr><tr><td>AIP ENR 5</td><td>特殊用途空域资料</td></tr><tr><td>AUP / UUP</td><td>动态航路可用性及空域分配</td></tr><tr><td>NOTAM</td><td>航路临时关闭及运行限制</td></tr><tr><td>ADP</td><td>每日空中交通流量管理信息</td></tr></tbody></table></div>
+<p><strong>官方查询入口</strong></p>
+<ul><li><a href="https://aim-india.aai.aero/" target="_blank" rel="noopener noreferrer">印度航行情报平台（AIM）</a></li><li><a href="https://www.atfmaai.aero/portal" target="_blank" rel="noopener noreferrer">印度空中交通流量管理平台（ATFM）</a></li><li><a href="https://aim-india.aai.aero.in/eaip/eaip-v2-04-2026/eAIP/IN-ENR%201.9-en-GB.html" target="_blank" rel="noopener noreferrer">印度AIP ENR 1.9</a></li><li><a href="https://aim-india.aai.aero.in/eaip/eaip-v2-01-2026/eAIP/IN-ENR%203.2L639-en-GB.html" target="_blank" rel="noopener noreferrer">印度AIP ENR 3.2 L639</a></li></ul>
+<h2>08｜结语</h2>
+<p>印度CDR体系将传统的静态航路结构与动态空域分配机制相结合。</p>
+<p>AIP负责定义航路结构及使用规则，NOTAM公布临时运行限制，AUP/UUP提供动态空域可用性信息，ATC负责实际运行中的协调与执行。对于航行情报和飞行签派人员而言，CDR管理不仅需要掌握航路结构，还需要及时掌握航路的可用状态。</p>
+<p><strong>航图上存在的航路，不一定可以规划；可以规划的航路，也不代表在所有时段和高度均可使用。</strong></p>]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[香港机场调整飞行计划申报程序，12月14日起实施]]></title>
       <link>https://abgrvw.vercel.app/post?slug=issue-10</link>
       <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-10</guid>
