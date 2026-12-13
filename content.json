@@ -10,6 +10,18 @@
   },
   "writings": [
     {
+      "slug": "issue-13",
+      "title": "一场 G20 峰会，美国如何制定临时空域限制？",
+      "date": "2026-12-13 · 4 min read",
+      "publishedAt": "2026-12-13T11:55:29Z",
+      "body": "2026 年 12 月 14 日至 15 日，G20 领导人峰会将在美国佛罗里达州多拉市举行。\n\n为保障峰会期间的航空安全，FAA 发布专项 Flight Advisory，计划在迈阿密地区实施一系列临时飞行限制（Temporary Flight Restrictions，TFR）。\n\n此次峰会被列为国家特别安全事件（National Special Security Event，NSSE），涉及国家安全、空域管理、航空安保以及航行情报发布等多项工作。\n\n**那么，一场大型国际会议的安全保障需求，如何最终转化为一份具有法律约束力的 NOTAM？**\n\n## 01｜谁有权提出临时空域限制？\n\n此次 G20 峰会的空域限制由美国国土安全部（DHS）提出需求，FAA 负责制定和发布。\n\n根据 FAA Order JO 7210.3，负责保护相关人员的联邦政府机构可以向 FAA 总部提出 VIP TFR 申请，由 FAA 系统运行安全部门的负责人或其指定人员发布。\n\n在整个过程中，美国特勤局（USSS）、运输安全管理局（TSA）、FAA 及相关空中交通管制单位分别承担安全保障、航空安保和运行协调等工作。\n\n![图片说明](https://abgrvw.vercel.app/images/美国大型活动临时飞行限制机制.png)\n\n安全机构提出需求，FAA 将其转化为具体的航空运行限制，最终通过航行情报系统向航空业界公布。\n\n## 02｜为什么需要两种法规依据？\n\n此次 FAA 发布的 G20 Flight Advisory 涉及两项联邦航空法规：\n\n- **14 CFR §91.141：** 总统及其他受保护公众人物附近的飞行限制。\n- **14 CFR §99.7：** 出于国家安全需要发布的特别安全指令（SSI）。\n\n![图片说明](https://abgrvw.vercel.app/images/两种法规依据的协同应用.png)\n\n两项法规的侧重点有所不同。前者主要针对特定人员的安全保障，后者则用于满足更广泛的国家安全需求。\n\n在大型国际活动中，FAA 可以综合运用不同法规，对有人驾驶航空器和无人驾驶航空器实施相应的运行限制。\n\n## 03｜限制空域不等于关闭机场\n\n此次 G20 峰会面临的一个重要问题，是如何兼顾安全保障与迈阿密国际机场（KMIA）的正常运行。\n\n根据迈阿密机场 12 月 10 日发布的消息，机场预计接收超过 40 架次国际代表团抵达航班，同时计划维持正常的定期商业航班运行。\n\nFAA 并未采用全面停止航空活动的方式，而是根据不同航空活动的性质制定相应的管理要求。\n\n![图片说明](https://abgrvw.vercel.app/images/不同航空活动的分类管理.png)\n\n符合相关安保条件的商业运输航班可以按照适用规定运行，医疗救援及公共安全飞行需要进行专项协调，飞行训练、航空观光及无人机等活动则受到相应限制。\n\n这种差异化管理方式，有助于减少大型活动对正常民航运输的影响。\n\n## 04｜从 Flight Advisory 到 FDC NOTAM\n\n此次 G20 峰会空域限制的发布过程中，涉及两种值得关注的航行情报产品。\n\n**Flight Advisory（飞行预告）**\n\n提前向航空业界公布计划实施的空域限制及相关运行要求，为航空公司、飞行员、签派员和机场运行单位预留准备时间。\n\n**FDC NOTAM（飞行数据中心航行通告）**\n\n依据适用法规正式公布飞行限制，明确限制范围、生效时间和运行要求。\n\n![图片说明](https://abgrvw.vercel.app/images/FlightAdvisory与FDCNOTAM对比图.png)\n\nFAA 在此次 G20 Flight Advisory 中也特别提醒航空器运营人，应持续检查最新 NOTAM，以获取正式的强制性空域限制信息。\n\n**Flight Advisory 用于提前准备，实际航空运行则应以最新有效的 NOTAM 为依据。**\n\n## 05｜为什么使用 FDC NOTAM？\n\n在美国航行通告体系中，FDC NOTAM 不仅用于公布仪表飞行程序的临时变化，还用于发布具有法规性质的航空运行限制。\n\n根据 FAA Order JO 7930.2，依据 §91.141 和 §99.7 制定的飞行限制，由 FAA 相关系统运行安全部门发布。\n\n这类通告与普通机场设施故障通告有所不同。\n\n它不仅告知航空器运营人空域发生了什么变化，还明确了航空器必须遵守的运行要求。此类短期限制也无须等待常规 AIRAC 生效周期。\n\n## 结语\n\n从国土安全部提出需求，到 FAA 制定空域限制，再到 FDC NOTAM 正式发布，一场国际会议的安全保障需求最终转化为可执行的航空运行规则。\n\n在这一过程中，航行情报承担着连接国家安全、空域管理与民航运行的重要作用。\n\n**NOTAM 不仅是航空运行信息的载体，也是空域管理措施落地的重要工具。**\n\n---\n\n## 参考资料\n\n**1. FAA — 2026 G20 Summit Flight Advisory**\n\nhttps://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf\n\n**2. FAA Order JO 7210.3 — VIP Temporary Flight Restrictions**\n\nhttps://www.faa.gov/air_traffic/publications/atpubs/foa_html/chap20_section_6.html\n\n**3. FAA Order JO 7210.3 — Special Security Instructions**\n\nhttps://www.faa.gov/air_traffic/publications/atpubs/foa_html/chap21_section_6.html\n\n**4. FAA Order JO 7930.2 — Transmitting FDC NOTAM Data**\n\nhttps://www.faa.gov/air_traffic/publications/atpubs/notam_html/chap7_section_1.html\n\n**5. Miami-Dade — Temporary Flight Restriction near MIA during the G20 Leaders’ Summit**\n\nhttps://www.miamidade.gov/global/release.page?Mduid_release=rel1796922902520102\n\n**6. FAA — Temporary Flight Restrictions（TFR 官方查询平台）**\n\nhttps://tfr.faa.gov/",
+      "tags": [
+        "民航"
+      ],
+      "issueNumber": 13,
+      "issueUrl": "https://github.com/abgrvw/minimal-personal-blog/issues/13"
+    },
+    {
       "slug": "issue-12",
       "title": "穿越北太平洋：NOPAC航路体系解析",
       "date": "2026-12-10 · 8 min read",
