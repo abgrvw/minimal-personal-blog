@@ -7,6 +7,36 @@
     <language>zh-CN</language>
     <atom:link href="https://abgrvw.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title><![CDATA[匈牙利将新增 W 系列 NOTAM，专门发布临时特殊活动空域信息]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-14</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-14</guid>
+      <pubDate>Tue, 15 Dec 2026 14:01:41 GMT</pubDate>
+      <description><![CDATA[2026 年 12 月 14 日，匈牙利空中航行服务提供商 HungaroControl 发布 AIP SUP 008/2026 ，宣布自 2027 年 1 月 4 日起，正式启用新的 W 系列航行通告（NOTAM）。该系列将专门用于发布布达佩斯飞行情报区（LHCC）内临时特殊活动空域（Ad-hoc Special Activity Areas）的相关信息。 此次调整旨在提高航行通告的分发与管理效]]></description>
+      <content:encoded><![CDATA[<p class="lede">2026 年 12 月 14 日，匈牙利空中航行服务提供商 HungaroControl 发布 <strong>AIP SUP 008/2026</strong>，宣布自 2027 年 1 月 4 日起，正式启用新的 W 系列航行通告（NOTAM）。该系列将专门用于发布布达佩斯飞行情报区（LHCC）内临时特殊活动空域（Ad-hoc Special Activity Areas）的相关信息。</p>
+<p>此次调整旨在提高航行通告的分发与管理效率，进一步优化现有 NOTAM 系列的业务分工。</p>
+<h2>01｜W 系列 NOTAM 发布哪些内容？</h2>
+<p>自 2027 年 1 月 4 日起，布达佩斯飞行情报区内涉及临时特殊活动空域的以下信息，将统一通过 W 系列 NOTAM 发布：</p>
+<ul><li>临时特殊活动空域的设立（Establishment）；</li><li>空域的激活（Activation）；</li><li>空域的解除激活（Deactivation）；</li><li>其他相关运行变化（Operational Changes）。</li></ul>
+<p>需要注意的是，上述信息将<strong>仅通过 W 系列发布</strong>，而非在原有系列与 W 系列中重复发布。</p>
+<p>W 系列是对匈牙利现有 NOTAM 系列的补充，并不意味着取消其他通告系列。</p>
+<h2>02｜现有 NOTAM 如何过渡？</h2>
+<p>对于 2027 年 1 月 4 日之前已经发布的相关 NOTAM，匈牙利将保留其原有系列，直至通告被取消或有效期届满。</p>
+<div class="table-wrap"><table><thead><tr><th>通告情况</th><th>处理方式</th></tr></thead><tbody><tr><td>生效日前已发布的 NOTAM</td><td>保留原有系列</td></tr><tr><td>生效日起新发布的相关 NOTAM</td><td>使用 W 系列</td></tr><tr><td>原有有效 NOTAM</td><td>直至取消或失效</td></tr><tr><td>其他类型 NOTAM</td><td>不受此次调整影响</td></tr></tbody></table></div>
+<p>因此，在过渡阶段，与临时特殊活动空域有关的有效 NOTAM 可能同时存在于原有系列和 W 系列中。</p>
+<h2>03｜W 系列如何分发？</h2>
+<p>新设立的 W 系列将沿用现有 A 系列 NOTAM 的航空固定电信网（AFTN）分发清单。这意味着，匈牙利无需为 W 系列重新建立一套独立的国际分发网络。HungaroControl 同时强调，接收方有责任确保查阅所有与自身运行需求相关的 NOTAM 系列。</p>
+<p>如需加入或退出分发清单，可通过以下邮箱提出申请：<a href="#" target="_blank" rel="noopener noreferrer">notam@hungarocontrol.hu</a></p>
+<h2>04｜航行情报及运行单位需要做什么？</h2>
+<p>此次调整虽然不涉及空域结构本身的变更，但会直接影响航行通告的接收、处理及飞行前情报服务。</p>
+<p>对于航行情报机构、航空公司、飞行计划服务商及相关系统供应商，建议重点检查以下内容：</p>
+<ul><li>NOTAM 系列接收及处理规则；</li><li>NOTAM 数据库的系列配置；</li><li>飞行前资料公告（PIB）的筛选逻辑；</li><li>飞行计划系统的空域限制信息提取；</li><li>原有系列与 W 系列并存期间的通告检索。</li></ul>
+<p>如果系统仍按照原有系列进行筛选，即使已经接收到 W 系列 NOTAM，也可能无法将其正确纳入飞行前情报服务。</p>
+<p><strong>此次调整的关键，不仅在于新增一个通告系列，更在于确保航行情报从发布、分发、接收到最终使用的完整链路同步更新。</strong></p>
+<h2>05｜实施时间</h2>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>发布机构</td><td>HungaroControl</td></tr><tr><td>文件编号</td><td>AIP SUP 008/2026</td></tr><tr><td>发布日期</td><td>2026 年 12 月 14 日</td></tr><tr><td>生效日期</td><td>2027 年 1 月 4 日</td></tr><tr><td>文件所列结束日期</td><td>2027 年 3 月 18 日</td></tr><tr><td>修订性质</td><td>Non-AIRAC</td></tr><tr><td>涉及 FIR</td><td>Budapest FIR（LHCC）</td></tr><tr><td>新增系列</td><td>W</td></tr></tbody></table></div>
+<p>根据文件说明，该 AIP SUP 将持续有效，直至相关内容正式纳入匈牙利 AIP。因此，2027 年 3 月 18 日是该补充资料所列的结束日期，并非 W 系列 NOTAM 的停止使用日期。</p>]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[一场 G20 峰会，美国如何制定临时空域限制？]]></title>
       <link>https://abgrvw.vercel.app/post?slug=issue-13</link>
       <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-13</guid>
