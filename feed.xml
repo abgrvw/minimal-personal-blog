@@ -7,13 +7,39 @@
     <language>zh-CN</language>
     <atom:link href="https://abgrvw.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title><![CDATA[荷兰合并军民航国际航行通告室，新增 Z 系列]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-16</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-16</guid>
+      <pubDate>Wed, 16 Dec 2026 12:01:19 GMT</pubDate>
+      <description><![CDATA[最近查阅荷兰航行通告（NOTAM）时，你可能会在新设的 Z 系列里读到原本属于 M 系列的军用通告。到了 2027 年 1 月，同一事项又可能回到 M 系列。 这次 M → Z → M 的变化，源于荷兰军民航国际航行通告室的合并。对签派员和机组来说，有一个日期值得记住： 2027 年 2 月 1 日起，Z 系列才专门用于发布与军航飞行员直接相关的鸟击风险信息。 两个通告室，统一到阿姆斯特丹 根据荷]]></description>
+      <content:encoded><![CDATA[<p class="lede">最近查阅荷兰航行通告（NOTAM）时，你可能会在新设的 Z 系列里读到原本属于 M 系列的军用通告。到了 2027 年 1 月，同一事项又可能回到 M 系列。</p>
+<p>这次 <strong>M → Z → M</strong> 的变化，源于荷兰军民航国际航行通告室的合并。对签派员和机组来说，有一个日期值得记住：<strong>2027 年 2 月 1 日起，Z 系列才专门用于发布与军航飞行员直接相关的鸟击风险信息。</strong></p>
+<h2>两个通告室，统一到阿姆斯特丹</h2>
+<p>根据荷兰空中交通管制机构（LVNL）发布的航空资料通报 AIC A 04/2026，自 2026 年 11 月 26 日起，阿姆斯特丹飞行服务中心（FSC）已接手荷兰全部 EH 航行通告的发布和维护工作。</p>
+<p>军方国际航行通告室（EHMC NOF）的业务正逐步并入该中心的国际航行通告室（EHAM NOF）。<strong>2027 年 1 月 1 日，EHMC NOF 将停用。</strong> 此后，民航和军航通告都由 EHAM NOF 统一发布。</p>
+<h2>哪些通告会从 M 转到 Z？</h2>
+<p>判断一份 M 系列通告是否需要转入 Z 系列，关键看它的<strong>结束日期</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>时间</th><th>通告如何调整</th></tr></thead><tbody><tr><td>2026 年 11 月 26 日至 12 月 31 日</td><td>结束日期晚于 2026 年 12 月 31 日的 M 系列通告，逐步转入 Z 系列。</td></tr><tr><td>2027 年 1 月 1 日至 1 月 31 日</td><td>上一阶段转入 Z 系列的通告，由 EHAM NOF 逐步转回 M 系列。</td></tr><tr><td>2027 年 2 月 1 日起</td><td>Z 系列仅发布与军航飞行员直接相关的鸟击风险信息。</td></tr></tbody></table></div>
+<p>假设两份 M 系列通告在同一天发布，一份在 2026 年 12 月 31 日结束，另一份到 2027 年 3 月 15 日才结束。按这次安排，只有后一份需要先转入 Z 系列，再于 2027 年 1 月转回 M 系列。</p>
+<p>两次转移都是分批进行的。因此，<strong>元旦当天，军方通告室停用，通告转回 M 系列的工作才刚开始。</strong> 这也是为什么 1 月份查到的 Z 系列通告仍可能涉及鸟击以外的事项。</p>
+<h2>过渡期结束后，四个系列各发什么？</h2>
+<p>从 2027 年 2 月 1 日起，荷兰航行通告按以下四个系列发布。</p>
+<div class="table-wrap"><table><thead><tr><th>系列</th><th>主要内容</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>国内外仪表飞行（IFR）和目视飞行（VFR）在航路飞行或进出国际机场时直接关注的信息。</td></tr><tr><td><strong>B</strong></td><td>国内外 IFR 和 VFR 航班进出机场时直接关注的信息。</td></tr><tr><td><strong>M</strong></td><td>与军用空域内及其下方的飞行、军用机场运行直接相关的信息，以及涉及军用航行资料汇编（MIL AIP）的永久性信息。</td></tr><tr><td><strong>Z</strong></td><td>与军航飞行员直接相关的鸟击风险信息。</td></tr></tbody></table></div>
+<p>荷兰方面特别说明，<strong>M 系列的适用范围没有变化</strong>。原来涉及哪些空域和责任区，调整后仍然适用，运行用途也保持不变。</p>
+<p>在民用和军用航行资料汇编（AIP）完全整合前，M 和 Z 两个系列的航行通告校核单还会列出最新的军用航空情报产品。</p>
+<h2>对飞行前准备有什么影响？</h2>
+<p>LVNL 明确，用户获取航行通告、解读通告系列的程序保持不变，飞行前资料公告（PIB）的生成方式和格式也不变。飞行前仍须查阅与本次飞行相关的全部有效通告。</p>
+<p>过渡期内，尤其要留意按系列筛选的结果。<strong>截至 2027 年 1 月 31 日，遇到 Z 系列通告时，先读正文，再判断它与本次飞行的关系。</strong> 仅凭字母 Z 就把它当作鸟击提示，可能会漏掉一份仍然适用的军用通告。</p>
+<hr>
+<p>资料来源：<a href="https://eaip.lvnl.nl/AIRAC%20AMDT%2011-2026_2026_10_29/eAIC/A%2004-2026_2026_10_15/EH-AIC-en-GB.html" target="_blank" rel="noopener noreferrer">荷兰 LVNL 航空资料通报 AIC A 04/2026《军民航国际航行通告室整合》</a>，2026 年 10 月 15 日发布。</p>]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[2027 年 1 月 1 日起，英国 NOTAM 取消 G 系列，新增 Y 系列]]></title>
       <link>https://abgrvw.vercel.app/post?slug=issue-15</link>
       <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-15</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:45 GMT</pubDate>
-      <description><![CDATA[2027 年 1 月 1 日起，英国 NOTAM 取消 G 系列，新增 Y 系列 假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？ 只查 B 系列，会漏掉洋区管制区内的空域限制通告。 这类通告将改由 J 系列发布。 根据英国民航局发布的航空资料通报 AIC Y 104/2026，自 2027 年 1 月 1 日 起，英国将取]]></description>
-      <content:encoded><![CDATA[<h1>2027 年 1 月 1 日起，英国 NOTAM 取消 G 系列，新增 Y 系列</h1>
-<p class="lede">假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？</p>
+      <description><![CDATA[假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？ 只查 B 系列，会漏掉洋区管制区内的空域限制通告。 这类通告将改由 J 系列发布。 根据英国民航局发布的航空资料通报 AIC Y 104/2026，自 2027 年 1 月 1 日 起，英国将取消 G 系列，同时新增 Y 系列。这两项调整涉及不同的通告，查阅时要分开看。 G ]]></description>
+      <content:encoded><![CDATA[<p class="lede">假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？</p>
 <p><strong>只查 B 系列，会漏掉洋区管制区内的空域限制通告。</strong> 这类通告将改由 J 系列发布。</p>
 <p>根据英国民航局发布的航空资料通报 AIC Y 104/2026，自 <strong>2027 年 1 月 1 日</strong>起，英国将取消 G 系列，同时新增 Y 系列。这两项调整涉及不同的通告，查阅时要分开看。</p>
 <h2>G 系列取消，原有通告分到哪里？</h2>
