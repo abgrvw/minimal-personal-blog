@@ -7,6 +7,32 @@
     <language>zh-CN</language>
     <atom:link href="https://abgrvw.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title><![CDATA[2027 年 1 月 1 日起，英国 NOTAM 取消 G 系列，新增 Y 系列]]></title>
+      <link>https://abgrvw.vercel.app/post?slug=issue-15</link>
+      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-15</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:45 GMT</pubDate>
+      <description><![CDATA[2027 年 1 月 1 日起，英国 NOTAM 取消 G 系列，新增 Y 系列 假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？ 只查 B 系列，会漏掉洋区管制区内的空域限制通告。 这类通告将改由 J 系列发布。 根据英国民航局发布的航空资料通报 AIC Y 104/2026，自 2027 年 1 月 1 日 起，英国将取]]></description>
+      <content:encoded><![CDATA[<h1>2027 年 1 月 1 日起，英国 NOTAM 取消 G 系列，新增 Y 系列</h1>
+<p class="lede">假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？</p>
+<p><strong>只查 B 系列，会漏掉洋区管制区内的空域限制通告。</strong> 这类通告将改由 J 系列发布。</p>
+<p>根据英国民航局发布的航空资料通报 AIC Y 104/2026，自 <strong>2027 年 1 月 1 日</strong>起，英国将取消 G 系列，同时新增 Y 系列。这两项调整涉及不同的通告，查阅时要分开看。</p>
+<h2>G 系列取消，原有通告分到哪里？</h2>
+<div class="table-wrap"><table><thead><tr><th>原 G 系列通告内容</th><th>调整后系列</th></tr></thead><tbody><tr><td>洋区管制区内的航路通告</td><td><strong>B</strong></td></tr><tr><td>洋区管制区内的空域限制通告</td><td><strong>J</strong></td></tr><tr><td>EGD701（赫布里底群岛）危险区中，位于西经 10° 以西的部分</td><td><strong>M</strong></td></tr></tbody></table></div>
+<p>看表时，第三行的经度值得留意。通报明确写了“西经 10° 以西”，不能据此把整个 EGD701 都归入 M 系列。</p>
+<p>举个例子，如果一份跨洋航班简报需要同时覆盖航路导航设施变化和临时空域限制，签派员复核模板时，就要分别检查 B 和 J 两个系列是否都在筛选范围内。若航路还涉及表中所列的危险区，再核对 M 系列。</p>
+<h2>三座基地从 U 系列转入新设的 Y 系列</h2>
+<p>新设的 <strong>Y 系列</strong>专门用于发布以下三座美国空军基地的航行通告：<strong>Mildenhall、Lakenheath 和 Fairford</strong>。</p>
+<p>U 系列仍然保留。如果原来用 U 系列同时跟踪这三座基地和其他英国军用机场，调整后就需要同时关注 U 和 Y。直接用 Y 替换 U，反而会漏掉其他机场的通告。</p>
+<h2>报文收到了，简报里就能看到吗？</h2>
+<p>英国民航局明确说明，<strong>Y 系列将沿用 U 系列的航空固定电信网（AFTN）分发名单</strong>。但报文发到哪个地址、值班人员能在简报里看到哪些内容，取决于两个不同环节。</p>
+<p>比如，某个地址按分发名单收到了 Y 系列报文，内部系统却仍然只提取 U 系列。这样一来，三座基地的新通告就可能进不了简报。</p>
+<p>如果你的团队按系列筛选通告，建议在生效前核对两处设置。</p>
+<ul><li><strong>查接收范围。</strong> 对照上表，确认所需系列都在接收范围内。如需变更 AFTN 分发名单，可按通报说明发邮件至 <code>notam.proposals@nats.co.uk</code>，写明 AFTN 地址和需要增加或移除的系列。</li><li><strong>查简报模板。</strong> 找出仍按 G 或 U 系列筛选的规则，逐项核对原来要查的内容。生效后，再用相关报文验证它们能否出现在值班人员实际使用的简报里。</li></ul>
+<p>回到开头的问题。元旦起，同一片洋区内新发布的通告，查航路信息看 <strong>B</strong>，查空域限制看 <strong>J</strong>。如果还要跟踪西经 10° 以西的 EGD701 危险区，别漏了 <strong>M</strong>。</p>
+<hr>
+<p>资料来源：<a href="https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/aip-supplements/EG_Circ_2026_Y_104_en.pdf" target="_blank" rel="noopener noreferrer">英国民航局 AIC Y 104/2026《英国航行通告系列调整》原文（PDF）</a>，2026 年 10 月 15 日发布。</p>]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[匈牙利将新增 W 系列 NOTAM，专门发布临时特殊活动空域信息]]></title>
       <link>https://abgrvw.vercel.app/post?slug=issue-14</link>
       <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-14</guid>
