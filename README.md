@@ -2,7 +2,7 @@
 
 零依赖静态个人站：单栏窄排版、姓名 + 日记板块，深浅主题自适应。页面运行时读取 `content.json` 渲染。
 
-**线上地址（Vercel 免费域名）：** https://abgrvw.vercel.app
+**线上地址（Cloudflare Pages 免费域名）：** https://abgrvw.pages.dev
 **GitHub 仓库：** https://github.com/abgrvw/minimal-personal-blog
 
 ## 日常写博客：用 GitHub Issue（推荐）
@@ -12,7 +12,7 @@
 1. 在 GitHub 仓库点 **Issues → New issue**。
 2. **Title** 就是文章标题；**正文用 Markdown 写**。
 3. 打上标签 **`blog`**（第一次可直接在标签框里输入并创建）。
-4. 提交（Submit new issue）。GitHub Action 会自动把文章写进 `content.json` 并 push；Vercel 检测到 push 后自动部署，几十秒后线上更新。
+4. 提交（Submit new issue）。GitHub Action 会自动把文章写进 `content.json` 并 push；Cloudflare Pages 检测到 push 后自动部署，几十秒后线上更新。
 
 文章网址是 `post.html?slug=issue-<Issue编号>`。如果想自定义网址，在正文第一行写：
 
@@ -47,10 +47,10 @@ Issue 上除了 `blog` 之外，**再加任意自定义标签就是文章的 tag
 
 **方式二：放进仓库，用自己的域名（最稳）**
 
-在仓库点 **Add file → Upload files**，把图片传到仓库里的一个目录（例如 `images/`），提交并等 Vercel 部署完成后，在 Issue 里写：
+在仓库点 **Add file → Upload files**，把图片传到仓库里的一个目录（例如 `images/`），提交并等 Cloudflare Pages 部署完成后，在 Issue 里写：
 
 ```
-![图片说明](https://abgrvw.vercel.app/images/你的文件名.png)
+![图片说明](https://abgrvw.pages.dev/images/你的文件名.png)
 ```
 
 好处是图片跟着仓库走，不依赖 GitHub 附件，删掉 Issue 也不会导致图片失效。
@@ -89,7 +89,7 @@ Issue 上除了 `blog` 之外，**再加任意自定义标签就是文章的 tag
 
 ### RSS 订阅
 
-站点自动生成 `feed.xml`，订阅地址：**https://abgrvw.vercel.app/feed.xml**。每条包含文章全文 HTML（含表格、图片、加粗等），在 Feedly、Inoreader、Reeder 等阅读器里直接粘贴这个地址即可订阅。
+站点自动生成 `feed.xml`，订阅地址：**https://abgrvw.pages.dev/feed.xml**。每条包含文章全文 HTML（含表格、图片、加粗等），在 Feedly、Inoreader、Reeder 等阅读器里直接粘贴这个地址即可订阅。
 
 - feed 由 GitHub Action 在同步 Issue 时一并生成，新增/修改/删除文章后自动更新，不需要手动维护。
 - 页脚有低调的 RSS 链接；页面 `<head>` 里也加了 `<link rel="alternate">`，支持阅读器自动发现。
@@ -97,7 +97,7 @@ Issue 上除了 `blog` 之外，**再加任意自定义标签就是文章的 tag
 
 ## 改站点信息
 
-首页只显示站点名（`siteName`）和日记列表；`content.json` 里的 `avatar` / `bio` / `quote` / `social` / `albums` 目前不会展示。站点名在 `content.json` 里改（GitHub 网页点 ✏️ 编辑），提交后 Vercel 自动部署。日记列表完全由带 `blog` 标签的 Issue 生成；`content.json` 里的 `writings` 会在每次同步时被覆盖，手工写入的文章会被清掉。
+首页只显示站点名（`siteName`）和日记列表；`content.json` 里的 `avatar` / `bio` / `quote` / `social` / `albums` 目前不会展示。站点名在 `content.json` 里改（GitHub 网页点 ✏️ 编辑），提交后 Cloudflare Pages 自动部署。日记列表完全由带 `blog` 标签的 Issue 生成；`content.json` 里的 `writings` 会在每次同步时被覆盖，手工写入的文章会被清掉。
 
 ## 目录结构
 
