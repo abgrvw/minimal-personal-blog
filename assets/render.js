@@ -187,7 +187,7 @@ function renderHome(data, activeTag) {
     return !activeTag || tagsOf(w).indexOf(activeTag) !== -1;
   }).map(function (w) {
     return '<li><a href="post.html?slug=' + encodeURIComponent(w.slug || '') + '">'
-      + esc(w.title) + '</a></li>';
+      + esc(w.title) + '</a> <span data-views-for="' + esc(w.slug) + '" style="color:var(--muted);font-size:0.85em"></span></li>';
   }).join('');
 
   return ''
@@ -212,7 +212,7 @@ function renderPost(data, slug) {
   return ''
     + '<a class="back-link" href="index.html">← Back</a>'
     + '<article><h1>' + esc(post.title) + '</h1>'
-    + '<p class="meta">' + esc(post.date) + '</p>'
+    + '<p class="meta">' + esc(post.date) + ' <span id="post-views"></span></p>'
     + (tags ? '<div class="post-tags">' + tags + '</div>' : '')
     + markdownBlocks(post.body).join('\n')
     + '</article>';
@@ -250,9 +250,9 @@ function renderAll(data, page, slug) {
   var app = document.getElementById('app');
   var activeTag = new URLSearchParams(location.search).get('tag') || '';
   if (app) {
-    if (page === 'post') app.innerHTML = renderPost(data, slug);
+    if (page === 'post') { app.innerHTML = renderPost(data, slug); recordView(slug); }
     else if (page === 'photos') app.innerHTML = renderPhotos(data);
-    else app.innerHTML = renderHome(data, activeTag);
+    else { app.innerHTML = renderHome(data, activeTag); fillHomeViews(); }
   }
 
   var footer = document.querySelector('[data-footer]');
@@ -275,4 +275,60 @@ function renderAll(data, page, slug) {
 /* Reuse the same renderer from Node (feed generation) without duplicating Markdown logic. */
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = { esc: esc, safeUrl: safeUrl, inlineMd: inlineMd, markdownBlocks: markdownBlocks };
+}
+
+/* View counter: same-origin /api/views (Pages Function + D1).
+   Failures are silent: no number is shown and rendering is unaffected. */
+function viewsToday() {
+  try {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit'
+    }).format(new Date());
+  } catch (e) { return ''; }
+}
+
+function isAdminPreview() {
+  return /admin\.html$/.test(location.pathname);
+}
+
+function fillHomeViews() {
+  if (isAdminPreview() || typeof fetch !== 'function') return;
+  var els = document.querySelectorAll('[data-views-for]');
+  if (!els.length) return;
+  fetch('/api/views', { headers: { Accept: 'application/json' } })
+    .then(function (r) { if (!r.ok) throw new Error('views'); return r.json(); })
+    .then(function (data) {
+      var views = data && data.views;
+      if (!views || typeof views !== 'object') return;
+      els.forEach(function (el) {
+        var n = views[el.getAttribute('data-views-for')];
+        el.textContent = '阅读 ' + (typeof n === 'number' ? n : 0);
+      });
+    })
+    .catch(function () { /* silent */ });
+}
+
+function recordView(slug) {
+  if (isAdminPreview() || typeof fetch !== 'function') return;
+  if (!/^[a-z0-9-]{1,64}$/.test(slug || '')) return;
+  var el = document.getElementById('post-views');
+  if (!el) return;
+  var key = 'views:' + slug + ':' + viewsToday();
+  var counted = false;
+  try { counted = !!localStorage.getItem(key); } catch (e) {}
+  var request = counted
+    ? fetch('/api/views?slug=' + encodeURIComponent(slug), { headers: { Accept: 'application/json' } })
+    : fetch('/api/views', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ slug: slug })
+      });
+  request
+    .then(function (r) { if (!r.ok) throw new Error('views'); return r.json(); })
+    .then(function (data) {
+      if (!data || typeof data.views !== 'number') return;
+      try { localStorage.setItem(key, '1'); } catch (e) {}
+      el.textContent = '· 阅读 ' + data.views;
+    })
+    .catch(function () { /* silent */ });
 }
