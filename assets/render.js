@@ -258,7 +258,7 @@ function renderAll(data, page, slug) {
   var footer = document.querySelector('[data-footer]');
   if (footer) {
     footer.innerHTML = '© ' + new Date().getFullYear() + ' ' + esc(data.siteName)
-      + ' · Built as a static site, hosted on Vercel.'
+      + ' · Built as a static site, hosted on Cloudflare Pages.'
       + ' · <a href="feed.xml">RSS</a>';
   }
 
