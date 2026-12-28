@@ -22,6 +22,18 @@
       "issueUrl": "https://github.com/abgrvw/minimal-personal-blog/issues/18"
     },
     {
+      "slug": "issue-17",
+      "title": "泰国 SUP B 系列如何有效监控？",
+      "date": "2026-12-28 · 1 min read",
+      "publishedAt": "2026-12-28T05:41:10Z",
+      "body": "## 泰国 AIP SUP A 系列与 B 系列的区别\n\n- **A 系列**：与国际民航有关的设施、服务和程序，国际分发；\n- **B 系列**：只与非国际民航运行有关的事项，仅国内分发。\n\n## 案例\n\n泰国 AIP SUP B22/26「TEMPORARY SUSPENSION OF TRANG DVOR/DME (TRN) – (VTST)」，内容如下：\n\n- VTST 的 TRN DVOR/DME 台临时停用；\n- 替代措施：在 TRN 台址同坐标（073032.1N 0993733.6E）设临时报告点 UGILU，供 ATS 航路 W35、W24、W32、W14 使用，直至 TRN 恢复正常运行。\n\n![图片说明](/images/泰supb2226.jpg)\n\n## 最微妙之处：恢复运行的通知方式\n\nVTST 是国内机场，TRN 是对外开放的导航台，但这份 SUP 泰国是通过国内分发的方式发布的，恢复使用也是通过国内 C 系列通告 C6945/26 通知的——国际渠道都看不到。\n\n## 解决方法\n\n泰国 AIS 官网提供 C 系列通告的 PDF 文件，末页附有效 B 系列 SUP 列表，能反映 B22/26 的取消状态。\n\n![图片说明](/images/泰国C系列.jpg)",
+      "tags": [
+        "民航"
+      ],
+      "issueNumber": 17,
+      "issueUrl": "https://github.com/abgrvw/minimal-personal-blog/issues/17"
+    },
+    {
       "slug": "issue-16",
       "title": "荷兰合并军民航国际航行通告室，新增 Z 系列",
       "date": "2026-12-16 · 3 min read",
