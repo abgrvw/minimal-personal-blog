@@ -19,7 +19,7 @@ const { esc, markdownBlocks } = require('../assets/render.js');
 const repo = process.env.GITHUB_REPOSITORY;
 const token = process.env.GITHUB_TOKEN;
 const api = (process.env.GITHUB_API_URL || 'https://api.github.com').replace(/\/$/, '');
-const SITE_URL = 'https://abgrvw.vercel.app';
+const SITE_URL = 'https://abgrvw.pages.dev';
 const contentPath = path.resolve(process.cwd(), 'content.json');
 const feedPath = path.resolve(process.cwd(), 'feed.xml');
 
@@ -54,6 +54,7 @@ function toPost(issue) {
   const slugMatch = body.match(/^\s*slug:\s*([a-z0-9][a-z0-9-]{0,60})\s*(?:\n|$)/i);
   const slug = slugMatch ? slugMatch[1].toLowerCase() : 'issue-' + issue.number;
   if (slugMatch) body = body.slice(slugMatch[0].length).trim();
+  body = body.replaceAll('https://abgrvw.vercel.app/images/', '/images/');
 
   return {
     slug: slug,
@@ -99,7 +100,7 @@ function rfc822(value) {
 function buildFeed(data, posts) {
   var items = posts.map(function (p) {
     var link = SITE_URL + '/post?slug=' + encodeURIComponent(p.slug || '');
-    var html = markdownBlocks(p.body).join('\n');
+    var html = markdownBlocks(p.body).join('\n').replaceAll('src="/images/', 'src="' + SITE_URL + '/images/');
     var plain = html.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
     return ''
       + '    <item>\n'
