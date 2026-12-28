@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title><![CDATA[AERO INTELLIGENCE]]></title>
-    <link>https://abgrvw.vercel.app/</link>
+    <link>https://abgrvw.pages.dev/</link>
     <description><![CDATA[AERO INTELLIGENCE 的日记]]></description>
     <language>zh-CN</language>
-    <atom:link href="https://abgrvw.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://abgrvw.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title><![CDATA[荷兰合并军民航国际航行通告室，新增 Z 系列]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-16</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-16</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-16</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-16</guid>
       <pubDate>Wed, 16 Dec 2026 12:01:19 GMT</pubDate>
       <description><![CDATA[最近查阅荷兰航行通告（NOTAM）时，你可能会在新设的 Z 系列里读到原本属于 M 系列的军用通告。到了 2027 年 1 月，同一事项又可能回到 M 系列。 这次 M → Z → M 的变化，源于荷兰军民航国际航行通告室的合并。对签派员和机组来说，有一个日期值得记住： 2027 年 2 月 1 日起，Z 系列才专门用于发布与军航飞行员直接相关的鸟击风险信息。 两个通告室，统一到阿姆斯特丹 根据荷]]></description>
       <content:encoded><![CDATA[<p class="lede">最近查阅荷兰航行通告（NOTAM）时，你可能会在新设的 Z 系列里读到原本属于 M 系列的军用通告。到了 2027 年 1 月，同一事项又可能回到 M 系列。</p>
@@ -35,8 +35,8 @@
     </item>
     <item>
       <title><![CDATA[2027 年 1 月 1 日起，英国 NOTAM 取消 G 系列，新增 Y 系列]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-15</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-15</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-15</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-15</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:45 GMT</pubDate>
       <description><![CDATA[假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？ 只查 B 系列，会漏掉洋区管制区内的空域限制通告。 这类通告将改由 J 系列发布。 根据英国民航局发布的航空资料通报 AIC Y 104/2026，自 2027 年 1 月 1 日 起，英国将取消 G 系列，同时新增 Y 系列。这两项调整涉及不同的通告，查阅时要分开看。 G ]]></description>
       <content:encoded><![CDATA[<p class="lede">假如你平时用 G 系列筛选英国发布的洋区航行通告（NOTAM），元旦后，把筛选条件里的 G 改成 B，能查全原来的内容吗？</p>
@@ -60,8 +60,8 @@
     </item>
     <item>
       <title><![CDATA[匈牙利将新增 W 系列 NOTAM，专门发布临时特殊活动空域信息]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-14</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-14</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-14</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-14</guid>
       <pubDate>Tue, 15 Dec 2026 14:01:41 GMT</pubDate>
       <description><![CDATA[2026 年 12 月 14 日，匈牙利空中航行服务提供商 HungaroControl 发布 AIP SUP 008/2026 ，宣布自 2027 年 1 月 4 日起，正式启用新的 W 系列航行通告（NOTAM）。该系列将专门用于发布布达佩斯飞行情报区（LHCC）内临时特殊活动空域（Ad-hoc Special Activity Areas）的相关信息。 此次调整旨在提高航行通告的分发与管理效]]></description>
       <content:encoded><![CDATA[<p class="lede">2026 年 12 月 14 日，匈牙利空中航行服务提供商 HungaroControl 发布 <strong>AIP SUP 008/2026</strong>，宣布自 2027 年 1 月 4 日起，正式启用新的 W 系列航行通告（NOTAM）。该系列将专门用于发布布达佩斯飞行情报区（LHCC）内临时特殊活动空域（Ad-hoc Special Activity Areas）的相关信息。</p>
@@ -90,8 +90,8 @@
     </item>
     <item>
       <title><![CDATA[一场 G20 峰会，美国如何制定临时空域限制？]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-13</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-13</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-13</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-13</guid>
       <pubDate>Sun, 13 Dec 2026 11:55:29 GMT</pubDate>
       <description><![CDATA[2026 年 12 月 14 日至 15 日，G20 领导人峰会将在美国佛罗里达州多拉市举行。 为保障峰会期间的航空安全，FAA 发布专项 Flight Advisory，计划在迈阿密地区实施一系列临时飞行限制（Temporary Flight Restrictions，TFR）。 此次峰会被列为国家特别安全事件（National Special Security Event，NSSE），涉及国家]]></description>
       <content:encoded><![CDATA[<p class="lede">2026 年 12 月 14 日至 15 日，G20 领导人峰会将在美国佛罗里达州多拉市举行。</p>
@@ -102,19 +102,19 @@
 <p>此次 G20 峰会的空域限制由美国国土安全部（DHS）提出需求，FAA 负责制定和发布。</p>
 <p>根据 FAA Order JO 7210.3，负责保护相关人员的联邦政府机构可以向 FAA 总部提出 VIP TFR 申请，由 FAA 系统运行安全部门的负责人或其指定人员发布。</p>
 <p>在整个过程中，美国特勤局（USSS）、运输安全管理局（TSA）、FAA 及相关空中交通管制单位分别承担安全保障、航空安保和运行协调等工作。</p>
-<p><img src="https://abgrvw.vercel.app/images/美国大型活动临时飞行限制机制.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/美国大型活动临时飞行限制机制.png" alt="图片说明"></p>
 <p>安全机构提出需求，FAA 将其转化为具体的航空运行限制，最终通过航行情报系统向航空业界公布。</p>
 <h2>02｜为什么需要两种法规依据？</h2>
 <p>此次 FAA 发布的 G20 Flight Advisory 涉及两项联邦航空法规：</p>
 <ul><li><strong>14 CFR §91.141：</strong> 总统及其他受保护公众人物附近的飞行限制。</li><li><strong>14 CFR §99.7：</strong> 出于国家安全需要发布的特别安全指令（SSI）。</li></ul>
-<p><img src="https://abgrvw.vercel.app/images/两种法规依据的协同应用.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/两种法规依据的协同应用.png" alt="图片说明"></p>
 <p>两项法规的侧重点有所不同。前者主要针对特定人员的安全保障，后者则用于满足更广泛的国家安全需求。</p>
 <p>在大型国际活动中，FAA 可以综合运用不同法规，对有人驾驶航空器和无人驾驶航空器实施相应的运行限制。</p>
 <h2>03｜限制空域不等于关闭机场</h2>
 <p>此次 G20 峰会面临的一个重要问题，是如何兼顾安全保障与迈阿密国际机场（KMIA）的正常运行。</p>
 <p>根据迈阿密机场 12 月 10 日发布的消息，机场预计接收超过 40 架次国际代表团抵达航班，同时计划维持正常的定期商业航班运行。</p>
 <p>FAA 并未采用全面停止航空活动的方式，而是根据不同航空活动的性质制定相应的管理要求。</p>
-<p><img src="https://abgrvw.vercel.app/images/不同航空活动的分类管理.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/不同航空活动的分类管理.png" alt="图片说明"></p>
 <p>符合相关安保条件的商业运输航班可以按照适用规定运行，医疗救援及公共安全飞行需要进行专项协调，飞行训练、航空观光及无人机等活动则受到相应限制。</p>
 <p>这种差异化管理方式，有助于减少大型活动对正常民航运输的影响。</p>
 <h2>04｜从 Flight Advisory 到 FDC NOTAM</h2>
@@ -123,7 +123,7 @@
 <p>提前向航空业界公布计划实施的空域限制及相关运行要求，为航空公司、飞行员、签派员和机场运行单位预留准备时间。</p>
 <p><strong>FDC NOTAM（飞行数据中心航行通告）</strong></p>
 <p>依据适用法规正式公布飞行限制，明确限制范围、生效时间和运行要求。</p>
-<p><img src="https://abgrvw.vercel.app/images/FlightAdvisory与FDCNOTAM对比图.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/FlightAdvisory与FDCNOTAM对比图.png" alt="图片说明"></p>
 <p>FAA 在此次 G20 Flight Advisory 中也特别提醒航空器运营人，应持续检查最新 NOTAM，以获取正式的强制性空域限制信息。</p>
 <p><strong>Flight Advisory 用于提前准备，实际航空运行则应以最新有效的 NOTAM 为依据。</strong></p>
 <h2>05｜为什么使用 FDC NOTAM？</h2>
@@ -152,8 +152,8 @@
     </item>
     <item>
       <title><![CDATA[穿越北太平洋：NOPAC航路体系解析]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-12</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-12</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-12</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-12</guid>
       <pubDate>Thu, 10 Dec 2026 14:11:54 GMT</pubDate>
       <description><![CDATA[从北美飞往日本、韩国和中国等东亚地区的航班，经常沿阿拉斯加半岛、阿留申群岛附近飞行，再穿越北太平洋进入东亚。 在这片远离陆地的洋上空域，有一组承担跨太平洋运输任务的固定航路—— NOPAC（North Pacific Route System，北太平洋航路体系） 。 过去，NOPAC由五条大致平行的ATS航路组成；经过近年重构后，航路间距缩小，运行性能要求提高，南侧空域也为航空公司自主规划航线释放]]></description>
       <content:encoded><![CDATA[<p class="lede">从北美飞往日本、韩国和中国等东亚地区的航班，经常沿阿拉斯加半岛、阿留申群岛附近飞行，再穿越北太平洋进入东亚。</p>
@@ -223,8 +223,8 @@
     </item>
     <item>
       <title><![CDATA[印度CDR航路使用指南：从航路公布到飞行计划申报]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-11</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-11</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-11</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-11</guid>
       <pubDate>Thu, 10 Dec 2026 13:10:57 GMT</pubDate>
       <description><![CDATA[在印度境内进行航路规划时，部分航路需要根据军事活动、空域分配和运行需求动态开放。 这类航路被称为 CDR（Conditional Route，条件航路） ，是印度灵活使用空域（Flexible Use of Airspace，FUA）体系的重要组成部分。 对于签派人员而言，航图上存在一条航路，并不意味着当天就可以使用这条航路。 01｜什么是CDR？ CDR是指在特定条件下可以规划或使用的ATS航路]]></description>
       <content:encoded><![CDATA[<p class="lede">在印度境内进行航路规划时，部分航路需要根据军事活动、空域分配和运行需求动态开放。</p>
@@ -234,11 +234,11 @@
 <p>CDR是指在特定条件下可以规划或使用的ATS航路或航段。</p>
 <p>在传统空域管理模式下，民航航班往往需要绕飞军事活动空域。通过FUA机制，当相关空域满足释放条件时，民航航班可以按照规定使用预先公布的条件航路。</p>
 <p>这种运行方式可以减少不必要的绕飞，降低燃油消耗，提高空域利用效率。</p>
-<p><img src="https://abgrvw.vercel.app/images/CDR航路运行原理.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/CDR航路运行原理.png" alt="图片说明"></p>
 <p>CDR并不意味着航空器可以自由穿越限制空域，而是通过预先建立的航路结构，在规定条件下使用相关空域。</p>
 <h2>02｜CDR的三种类型</h2>
 <p>根据印度AIP ENR 1.9，印度将CDR划分为三个类别。</p>
-<p><img src="https://abgrvw.vercel.app/images/CDR三种类型对比.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/CDR三种类型对比.png" alt="图片说明"></p>
 <p><strong>CDR1（Permanently Plannable CDR）</strong></p>
 <p>在AIP公布的使用条件下，可以纳入飞行计划，但仍需检查NOTAM公布的临时关闭及其他限制信息。</p>
 <p>其开放条件可以是H24，也可以限定使用时间段或飞行高度层。</p>
@@ -263,20 +263,20 @@
 <div class="table-wrap"><table><thead><tr><th>时间（UTC）</th><th>工作内容</th></tr></thead><tbody><tr><td>D-1 05:30前</td><td>提交空域及CDR2使用需求</td></tr><tr><td>D-1 09:30前</td><td>RAMC发布AUP</td></tr><tr><td>D-1 10:30前</td><td>NAMC完成AUP汇总及网上发布</td></tr><tr><td>D-1 10:30后</td><td>运营人根据AUP提交或重新提交FPL</td></tr><tr><td>D-1 11:30、12:30</td><td>按需发布UUP</td></tr><tr><td>D 03:30—12:30</td><td>按需每小时发布UUP</td></tr></tbody></table></div>
 <p>其中，D代表运行当日，D-1代表运行前一日。</p>
 <p>AUP通常覆盖运行当日00:00—23:59 UTC。</p>
-<p><img src="https://abgrvw.vercel.app/images/印度AUPUUP发布时间轴.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/印度AUPUUP发布时间轴.png" alt="图片说明"></p>
 <p>当军事活动取消、提前结束或空域使用需求发生变化时，可以通过UUP调整原有空域分配结果。</p>
 <p>UUP既可以增加CDR的可用时间，也可以取消此前公布的可用航段。因此，运营人需要持续关注最新发布的空域使用计划。</p>
 <h2>05｜实际案例：L639航路（CDR2）</h2>
 <p>L639是印度AIP ENR 3.2公布的一条RNP 10航路，由印度中部的Bhopal（BPL）向西延伸至RASKI。</p>
 <p>根据印度AIP公布的航路资料：</p>
-<p><img src="https://abgrvw.vercel.app/images/L639CDR2航路案例.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/L639CDR2航路案例.png" alt="图片说明"></p>
 <p>AIP在L639的航路备注中明确规定：</p>
 <blockquote>Route available as CDR 2.</blockquote>
 <p>L639作为CDR2航路，其可用性由空域管理单元通过AUP/UUP公布。即使L639已经被收录在航空公司的航路数据库中，运营人也不能默认该航路可用。只有在最新AUP/UUP确认航路开放，并满足相应的时间、高度及其他运行条件后，才能将其纳入飞行计划。这也是CDR2与常规ATS航路在飞行计划申报方面的重要区别。</p>
 <h2>06｜如何在飞行计划中使用CDR？</h2>
 <p>在实际航路规划过程中，签派人员可以按照以下流程进行判断：</p>
 <ol><li>查询AIP ENR 3，确认航路结构、CDR类别及使用条件。</li><li>根据CDR类别，查询相应的航路可用性信息。</li><li>核对航空器预计通过航段的时间及飞行高度。</li><li>检查NOTAM及相关ATFM运行限制。</li><li>将符合规划条件的航段填入FPL Item 15。</li></ol>
-<p><img src="https://abgrvw.vercel.app/images/CDR航路规划判断流程.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/CDR航路规划判断流程.png" alt="图片说明"></p>
 <p>需要特别注意的是，CDR开放时间应结合航空器预计通过相关航段的时间进行判断，而不是仅以航班起飞时间为依据。</p>
 <p>如果最新UUP取消了相关CDR2航段的可用性，则需要重新评估航路方案，必要时修改飞行计划。</p>
 <h2>07｜相关资料在哪里查询？</h2>
@@ -291,8 +291,8 @@
     </item>
     <item>
       <title><![CDATA[香港机场调整飞行计划申报程序，12月14日起实施]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-10</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-10</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-10</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-10</guid>
       <pubDate>Wed, 09 Dec 2026 02:37:03 GMT</pubDate>
       <description><![CDATA[2026年12月4日，香港民航处发布 AIP SUP 28/26 ，对香港国际机场（VHHH）离场航班的飞行计划提交及后续修改程序作出调整。 自2026年12月14日起，定期航班、非定期航班及通用航空的运营人均可通过航空固定电信网（AFTN）提交飞行计划，无需事先向香港航行情报管理中心（AIMC）注册。 此次调整不仅扩大了AFTN申报渠道的适用范围，也明确了航路变更、航班延误及飞行计划重新提交的处]]></description>
       <content:encoded><![CDATA[<p class="lede">2026年12月4日，香港民航处发布 <strong>AIP SUP 28/26</strong>，对香港国际机场（VHHH）离场航班的飞行计划提交及后续修改程序作出调整。</p>
@@ -303,7 +303,7 @@
 <p>所有从香港国际机场起飞的IFR航班，均须将飞行计划及后续变更提交至AIMC，由其审核后分发至相关空中交通服务单位（ATS Units）。</p>
 <p>新程序实施后：</p>
 <ul><li>定期航班、非定期航班及通用航空均可使用AFTN申报；</li><li>无需提前向AIMC注册；</li><li>飞行计划及后续变更统一发送至 <strong>VHHHZPZA</strong>；</li><li>AIMC通过AFTN与运营人进行飞行计划核实。</li></ul>
-<p><img src="https://abgrvw.vercel.app/images/HKIAFPL流程.jpg" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/HKIAFPL流程.jpg" alt="图片说明"></p>
 <h2>02｜飞行计划报文如何编写？</h2>
 <p>如果运营人需要将飞行计划分发至特定收报单位，应按照香港AIP ENR 1.10第2.3.1段的要求，在报文正文前增加以 <code>AD</code> 开头的收报地址字段，以满足自动化处理要求。</p>
 <p>格式示意如下：</p>
@@ -314,7 +314,7 @@
 <h2>03｜修改航路，必须取消原飞行计划</h2>
 <p>此次修订中，值得航空公司签派人员重点关注的是飞行计划修改要求。</p>
 <p>当飞行计划第15项（Field 15）涉及香港飞行情报区（Hong Kong FIR）内的航路变更时，运营人必须先取消原飞行计划，再提交新的飞行计划。</p>
-<p><img src="https://abgrvw.vercel.app/images/香港FIR航路变更流程.jpg" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/香港FIR航路变更流程.jpg" alt="图片说明"></p>
 <p>香港民航处明确指出，如果未取消原飞行计划便提交新的飞行计划，新飞行计划将不予处理。</p>
 <p>这里需要注意适用范围：该项航路变更要求针对的是 <strong>香港FIR内的航路</strong>，而非所有飞行计划第15项的修改。</p>
 <h2>04｜航班延误应使用DLA报文</h2>
@@ -331,8 +331,8 @@
     </item>
     <item>
       <title><![CDATA[FAA 发布波音 777 卫星通信天线安装结构检查指令]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-9</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-9</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-9</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-9</guid>
       <pubDate>Mon, 07 Dec 2026 10:30:47 GMT</pubDate>
       <description><![CDATA[2026 年 12 月 4 日，美国联邦航空管理局（FAA）发布新的适航指令 AD 2026-24-09 ，要求对波音 777 系列飞机的卫星通信（SATCOM）高增益天线安装转接板进行重复腐蚀检查，并根据检查结果实施修理或更换。 该指令将于 2027 年 1 月 8 日正式生效 。 值得关注的是，此次适航指令所针对的并非卫星通信设备本身的通信性能，而是其安装结构可能引发的飞行安全风险。 01｜适]]></description>
       <content:encoded><![CDATA[<p class="lede">2026 年 12 月 4 日，美国联邦航空管理局（FAA）发布新的适航指令 <strong>AD 2026-24-09</strong>，要求对波音 777 系列飞机的卫星通信（SATCOM）高增益天线安装转接板进行重复腐蚀检查，并根据检查结果实施修理或更换。</p>
@@ -353,13 +353,13 @@
 <p><strong>SATCOM High Gain Antenna Adapter Plate（卫星通信高增益天线安装转接板）。</strong></p>
 <p>FAA 收到该部件出现腐蚀的报告。如果腐蚀持续发展，可能导致安装结构完整性下降，甚至发生部件在飞行过程中脱离航空器的情况，即 PDA（Part Departing Airplane）。</p>
 <p>其潜在风险链条如下：</p>
-<p>![图片说明](https://abgrvw.vercel.app/images/波音777 SATCOM天线腐蚀风险链.png)</p>
+<p>![图片说明](https://abgrvw.pages.dev/images/波音777 SATCOM天线腐蚀风险链.png)</p>
 <p>因此，虽然该指令归属于 ATA 23 通信系统章节，但其关注的核心实际上是结构安全。</p>
 <hr>
 <h1>03｜FAA 要求如何检查？</h1>
 <p>根据波音于 2025 年 5 月 16 日发布的 <strong>Boeing Alert Requirements Bulletin 777-23A0454 RB</strong>，运营人需要对天线安装转接板实施重复详细检查（Detailed Inspection，DET）。</p>
 <p>根据腐蚀程度，采取不同的处理措施。</p>
-<p><img src="https://abgrvw.vercel.app/images/波音777卫星通信转接板检查流程.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/波音777卫星通信转接板检查流程.png" alt="图片说明"></p>
 <p>更换件可以是符合要求的新件或可用件。但更换部件并不意味着可以永久终止重复检查。</p>
 <hr>
 <h1>04｜航空公司提出了哪些问题？</h1>
@@ -384,7 +384,7 @@
 <hr>
 <h1>06｜从波音技术通告到 FAA 适航指令</h1>
 <p>此次适航指令历经了一年多的技术评估与法规制定过程。</p>
-<p><img src="https://abgrvw.vercel.app/images/波音777卫星通信适航指令时间线.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/波音777卫星通信适航指令时间线.png" alt="图片说明"></p>
 <p>经过意见征集与技术评估，FAA 基本保留了原有拟议规则的要求，并通过引用纳入（Incorporation by Reference）的方式，将波音相关技术通告纳入适航指令的强制执行要求。</p>
 <p>这也是美国持续适航管理中典型的法规制定流程。</p>
 <hr>
@@ -395,8 +395,8 @@
     </item>
     <item>
       <title><![CDATA[FAA 收紧 LUAW 使用条件：进入跑道等待，必须有专人监督]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-8</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-8</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-8</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-8</guid>
       <pubDate>Sun, 06 Dec 2026 11:09:56 GMT</pubDate>
       <description><![CDATA[2026 年 11 月 24 日，美国联邦航空管理局（FAA）正式实施新的 Line Up and Wait（LUAW）运行要求，进一步收紧机场塔台使用这一程序的条件。 根据 FAA 发布的 N JO 7210.979 ，实施 LUAW 运行时，塔台必须设置独立的值班监督席位，且该席位不得与任何其他席位合并。 FAA 并没有取消 LUAW 程序，而是提高了使用这一程序的人员配置要求。 01｜什么是]]></description>
       <content:encoded><![CDATA[<p class="lede">2026 年 11 月 24 日，美国联邦航空管理局（FAA）正式实施新的 Line Up and Wait（LUAW）运行要求，进一步收紧机场塔台使用这一程序的条件。</p>
@@ -434,7 +434,7 @@
 <p>对于 LUAW 运行，FAA 原本就要求 Local Control 不得与非 Local Control 席位合并。</p>
 <p>此次修订则进一步要求 <strong>OS/CIC 也必须保持独立。</strong></p>
 <p><strong>新规下的 LUAW 席位配置示意：</strong></p>
-<p><img src="https://abgrvw.vercel.app/images/机场塔台岗位信息图.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/机场塔台岗位信息图.png" alt="图片说明"></p>
 <p>根据适用规定进行配置，当塔台无法满足独立监督席位的配置要求时，即不能实施 LUAW 运行。</p>
 <hr>
 <h2>04｜为什么要收紧 LUAW 使用条件？</h2>
@@ -459,7 +459,7 @@
 <p>LUAW 的主要价值之一，就是减少跑道占用时间。</p>
 <p>在其他运行条件允许的情况下，航空器可以提前完成进入跑道和对正动作，随后获得起飞许可。</p>
 <p><strong>两种离场运行方式对比：</strong></p>
-<p><img src="https://abgrvw.vercel.app/images/LUAW离场流程对比图.png" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/LUAW离场流程对比图.png" alt="图片说明"></p>
 <p>对于本身已配备独立监督人员的大型机场，此次调整可能不会明显改变现有运行方式。</p>
 <p>但对于人员配置有限、经常合并席位的塔台，LUAW 的可用性可能降低，进而影响离场效率及跑道运行容量。</p>
 <p>FAA 表示，此次调整不会影响机场运行。不过，截至目前，尚缺乏公开的量化数据来评估新规对不同机场跑道容量的实际影响。</p>
@@ -479,8 +479,8 @@
     </item>
     <item>
       <title><![CDATA[从上海到悉尼：飞机如何穿越西太平洋？]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-7</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-7</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-7</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-7</guid>
       <pubDate>Sat, 05 Dec 2026 12:15:07 GMT</pubDate>
       <description><![CDATA[从上海到悉尼：飞机如何穿越西太平洋？ 上海浦东（ZSPD）与悉尼国际机场（YSSY）之间的大圆距离约为 7,860 公里 ，飞行时间通常在 10 小时左右 。 从地图上看，这是一条由北半球飞向南半球、跨越赤道的国际航线。但在实际运行中，飞机并不会简单地沿着两座机场之间的最短路径飞行。 中国的国际进出境航路、日本的洋区飞行规则、西太平洋的空域结构，以及澳大利亚的灵活航路运行机制，共同决定了这条航线的]]></description>
       <content:encoded><![CDATA[<h1>从上海到悉尼：飞机如何穿越西太平洋？</h1>
@@ -498,13 +498,13 @@
 <p><strong>代表性 ATS 航路：</strong></p>
 <blockquote>A593、G339、A339、A216、B462、R204 等。</blockquote>
 <p>随着 UPR 运行机制的发展，航班在符合规定的洋区空域内，也可以采用经纬度航路点及 DCT 直飞航段进行航路优化。</p>
-<p><img src="https://abgrvw.vercel.app/images/浦东悉尼.jpg" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/浦东悉尼.jpg" alt="图片说明"></p>
 <h3>西部走廊：经菲律宾方向南下</h3>
 <p>西部走廊则沿中国东南方向的航路网络飞行，经 <strong>DOTMI</strong> 衔接香港 FIR，随后经菲律宾及印度尼西亚附近空域，进入澳大利亚北部，再继续飞往悉尼。</p>
 <p><strong>代表性 ATS 航路：</strong></p>
 <blockquote>A470、A461、B473、B587 等。</blockquote>
 <p>与东部走廊相比，西部走廊整体位置更加偏西，经过的空域及航路网络也有所不同。</p>
-<p><img src="https://abgrvw.vercel.app/images/浦东墨尔本.jpg" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/浦东墨尔本.jpg" alt="图片说明"></p>
 <p>两类走廊并非两条固定不变的航路，而是由国际进出境航路、ATS 航路、直飞航段及不同 FIR 的运行规则共同组成的航空运输网络。</p>
 <p>航空公司需要综合高空风场、气象条件、空域限制及航路可用性，确定具体的飞行路径。</p>
 <hr>
@@ -644,13 +644,13 @@
     </item>
     <item>
       <title><![CDATA[一个新的飞行情报区是如何诞生的？——多哈FIR全面实施纪实]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-6</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-6</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-6</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-6</guid>
       <pubDate>Mon, 30 Nov 2026 03:40:29 GMT</pubDate>
       <description><![CDATA[2026年11月26日，卡塔尔民航局（QCAA）发布公告，宣布卡塔尔正式承担多哈飞行情报区（Doha FIR）内相关国际水域上空的空中交通管理职责。 至此， 多哈FIR完成了自2022年启用以来的全部实施阶段。 对于普通旅客而言，这或许只是平常的一天。但在航行情报和航空运行领域，多个管制扇区、通信频率、ATS航路、航路点及航图在同一个AIRAC生效日迎来了调整。 曾经横亘在多哈FIR与巴林FIR之]]></description>
       <content:encoded><![CDATA[<p class="lede">2026年11月26日，卡塔尔民航局（QCAA）发布公告，宣布卡塔尔正式承担多哈飞行情报区（Doha FIR）内相关国际水域上空的空中交通管理职责。</p>
 <p>至此，<strong>多哈FIR完成了自2022年启用以来的全部实施阶段。</strong></p>
-<p><img src="https://abgrvw.vercel.app/images/OTDF.jpg" alt="图片说明"></p>
+<p><img src="https://abgrvw.pages.dev/images/OTDF.jpg" alt="图片说明"></p>
 <p>对于普通旅客而言，这或许只是平常的一天。但在航行情报和航空运行领域，多个管制扇区、通信频率、ATS航路、航路点及航图在同一个AIRAC生效日迎来了调整。</p>
 <p>曾经横亘在多哈FIR与巴林FIR之间的FL245垂直分界，也随之退出历史舞台。</p>
 <p><strong>从最初的申请到最终实施，一个新的飞行情报区究竟是如何诞生的？</strong></p>
@@ -762,8 +762,8 @@
     </item>
     <item>
       <title><![CDATA[芬兰自动化 RCR / SNOWTAM 发布模式]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-5</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-5</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-5</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-5</guid>
       <pubDate>Sat, 21 Nov 2026 12:55:22 GMT</pubDate>
       <description><![CDATA[芬兰自动化 RCR / SNOWTAM 体系 官方运行模式 根据芬兰 AIP AD 1.2： Finavia 运营的机场网络使用统一的跑道状况报告系统。 Lappeenranta（EFLP）也使用该系统。 系统将跑道检查结果转换为结构化 RCR。 RCR 用于生成 SNOWTAM 和 ATIS。 在适用情况下，SNOWTAM 和 ATIS 可以由系统自动生成和实时发布。 芬兰已经建立从跑道现场检查]]></description>
       <content:encoded><![CDATA[<h2>芬兰自动化 RCR / SNOWTAM 体系</h2>
@@ -840,16 +840,16 @@
     </item>
     <item>
       <title><![CDATA[欧控成员国及周边国家AIRAC出版核查]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-4</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-4</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-4</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-4</guid>
       <pubDate>Sat, 21 Nov 2026 11:25:54 GMT</pubDate>
       <description><![CDATA[欧控推出的 AIRAC出版核查 核心是为航空用户及行业提供最新的航空信息服务发行动态，助力其掌握可能影响空中交通服务航线网络变化的信息；该服务通过实时更新，涵盖ECAC成员国及周边国家3个AIRAC周期的参考文档信息，主要是各国AIP AMDT更新情况。 绿色表示航路之外的修订，包括进离场程序 黄色表示ATS航路或FRA修订 红色表示待确认 NIL表示没有修订 此页面可供导航数据库修订提交前参考：]]></description>
       <content:encoded><![CDATA[<p class="lede">欧控推出的<a href="https://www.eurocontrol.int/directory/national-airac-publication-review" target="_blank" rel="noopener noreferrer">AIRAC出版核查</a>核心是为航空用户及行业提供最新的航空信息服务发行动态，助力其掌握可能影响空中交通服务航线网络变化的信息；该服务通过实时更新，涵盖ECAC成员国及周边国家3个AIRAC周期的参考文档信息，主要是各国AIP AMDT更新情况。<br>绿色表示航路之外的修订，包括进离场程序<br>黄色表示ATS航路或FRA修订<br>红色表示待确认<br>NIL表示没有修订<br>此页面可供导航数据库修订提交前参考：需核对涉及国家的修订情况，至少要确保公司AIP订阅内容与此页面一致；同时需查阅各国/地区发布的TRIGGER NOTAM，确认已获取最新修订文件更新。</p>]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[美国机场消防等级查询指南]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-3</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-3</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-3</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-3</guid>
       <pubDate>Sat, 21 Nov 2026 11:19:53 GMT</pubDate>
       <description><![CDATA[Step 1 登录 FAA 网站，按照 Airports - Airport Safety 找到 Aircraft Rescue and Fire Fighting (ARFF) 。 Step 2 进入相关页面后会发现涉及的文件特别多，什么都不用看，直接网页往下拉就可以看到 Part 139 Airports and Requirements 这部分。 Step 3 只是查询某机场消防等级，那直接]]></description>
       <content:encoded><![CDATA[<h3>Step 1</h3>
@@ -865,8 +865,8 @@
     </item>
     <item>
       <title><![CDATA[PAFA 塔台及终端雷达进近管制临时调整运行时间]]></title>
-      <link>https://abgrvw.vercel.app/post?slug=issue-2</link>
-      <guid isPermaLink="true">https://abgrvw.vercel.app/post?slug=issue-2</guid>
+      <link>https://abgrvw.pages.dev/post?slug=issue-2</link>
+      <guid isPermaLink="true">https://abgrvw.pages.dev/post?slug=issue-2</guid>
       <pubDate>Sat, 21 Nov 2026 10:51:48 GMT</pubDate>
       <description><![CDATA[根据FAA安克雷奇区域管制中心（Anchorage ARTCC）交通管理官泰勒·布莱克威尔（Tyler Blackwell）于2026年10月15日向空中交通管制系统指挥中心（ATCSCC）发布的备忘录，费尔班克斯国际机场塔台及终端雷达进近管制（FAI Tower/TRACON）将临时调整日常运行时间。 运营时间调整自2026年10月18日起，直至另行通知，FAI塔台及终端雷达进近管制将由原本的2]]></description>
       <content:encoded><![CDATA[<p class="lede">根据FAA安克雷奇区域管制中心（Anchorage ARTCC）交通管理官泰勒·布莱克威尔（Tyler Blackwell）于2026年10月15日向空中交通管制系统指挥中心（ATCSCC）发布的备忘录，费尔班克斯国际机场塔台及终端雷达进近管制（FAI Tower/TRACON）将临时调整日常运行时间。<br><strong>运营时间调整自2026年10月18日起，直至另行通知，FAI塔台及终端雷达进近管制将由原本的24小时全天候运行，临时调整为每日阿拉斯加当地时间06:00至22:00运行。在每日22:00至次日06:00的关闭时段内，费尔班克斯国际机场将作为无塔台机场运行。</strong></p>
