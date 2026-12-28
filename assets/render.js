@@ -187,7 +187,7 @@ function renderHome(data, activeTag) {
     return !activeTag || tagsOf(w).indexOf(activeTag) !== -1;
   }).map(function (w) {
     return '<li><a href="post.html?slug=' + encodeURIComponent(w.slug || '') + '">'
-      + esc(w.title) + '</a> <span data-views-for="' + esc(w.slug) + '" style="color:var(--muted);font-size:0.85em"></span></li>';
+      + esc(w.title) + '</a></li>';
   }).join('');
 
   return ''
@@ -254,7 +254,7 @@ function renderAll(data, page, slug) {
   if (app) {
     if (page === 'post') { app.innerHTML = renderPost(data, slug); recordView(slug); }
     else if (page === 'photos') app.innerHTML = renderPhotos(data);
-    else { app.innerHTML = renderHome(data, activeTag); fillHomeViews(); }
+    else app.innerHTML = renderHome(data, activeTag);
   }
 
   var footer = document.querySelector('[data-footer]');
@@ -293,22 +293,6 @@ function isAdminPreview() {
   return /admin\.html$/.test(location.pathname);
 }
 
-function fillHomeViews() {
-  if (isAdminPreview() || typeof fetch !== 'function') return;
-  var els = document.querySelectorAll('[data-views-for]');
-  if (!els.length) return;
-  fetch('/api/views', { headers: { Accept: 'application/json' } })
-    .then(function (r) { if (!r.ok) throw new Error('views'); return r.json(); })
-    .then(function (data) {
-      var views = data && data.views;
-      if (!views || typeof views !== 'object') return;
-      els.forEach(function (el) {
-        var n = views[el.getAttribute('data-views-for')];
-        el.textContent = '阅读 ' + (typeof n === 'number' ? n : 0);
-      });
-    })
-    .catch(function () { /* silent */ });
-}
 
 function recordView(slug) {
   if (isAdminPreview() || typeof fetch !== 'function') return;
