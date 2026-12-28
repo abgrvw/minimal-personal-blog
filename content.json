@@ -1,13 +1,11 @@
 {
   "siteName": "AERO INTELLIGENCE",
   "avatar": "assets/avatar.svg",
-  "bio": "Your Name is a curious human, maker, and observer, based in Shanghai.",
+  "bio": "记录航行情报、空域规则与运行变化，也写电影、音乐和日常观察。",
   "quote": "“We see things not as they are, but as we are” — Anaïs Nin.",
   "social": {
-    "github": "@your-handle",
-    "x": "@your-handle",
-    "email": "hello@example.com"
-  },
+    "github": "@abgrvw"
+     },
   "writings": [
     {
       "slug": "issue-18",
