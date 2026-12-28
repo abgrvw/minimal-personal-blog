@@ -192,6 +192,8 @@ function renderHome(data, activeTag) {
 
   return ''
     + '<h1>' + esc(data.siteName) + '</h1>'
+    + (data.bio ? '<p class="bio">' + esc(data.bio) + '</p>' : '')
+    + (function () { var s = data.social || {}; var links = []; if (s.github) links.push('<a href="https://github.com/' + esc(String(s.github).replace(/^@/, '')) + '" target="_blank" rel="noopener">GitHub ' + esc(s.github) + '</a>'); if (s.x) links.push('<a href="https://x.com/' + esc(String(s.x).replace(/^@/, '')) + '" target="_blank" rel="noopener">X ' + esc(s.x) + '</a>'); if (s.email) links.push('<a href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a>'); return links.length ? '<p class="social">' + links.join(' · ') + '</p>' : ''; })()
     + '<section id="writings"><h2 class="h-writings">日记</h2>'
     + tagBar
     + '<ul class="link-list" data-writings>' + writings + '</ul>'
